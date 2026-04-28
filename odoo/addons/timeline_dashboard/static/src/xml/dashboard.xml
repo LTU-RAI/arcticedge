@@ -1,0 +1,10 @@
+<t t-name="TimelineDashboard">
+    <div class="o_form_view">
+        <h2>Timeline Dashboard</h2>
+
+        <input type="text" id="order_input" placeholder="Enter Order ID"/>
+        <button id="search_btn">Search</button>
+
+        <div id="result" style="margin-top:20px;"></div>
+    </div>
+</t>

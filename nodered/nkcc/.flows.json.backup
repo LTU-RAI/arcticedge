@@ -1,0 +1,300 @@
+[
+    {
+        "id": "847f58edcb0aed7b",
+        "type": "tab",
+        "label": "NKCC 1. nkcc -> ltu1 order sent",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "e1acf67ee08aae11",
+        "type": "tab",
+        "label": "NKCC 2. ltu -> nkcc order confirmation received",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "73a0081cceefc6c2",
+        "type": "tab",
+        "label": "NKCC 3. ltu -> nkcc order dispatch received",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "tls_config",
+        "type": "tls-config",
+        "name": "HiveMQ TLS",
+        "cert": "",
+        "key": "",
+        "ca": "",
+        "certname": "",
+        "keyname": "",
+        "caname": "",
+        "verifyservercert": true,
+        "alpnprotocol": ""
+    },
+    {
+        "id": "finland_broker",
+        "type": "mqtt-broker",
+        "name": "NKCC broker",
+        "broker": "2e1e3cee18194349943207bb6419f32f.s1.eu.hivemq.cloud",
+        "port": "8883",
+        "tls": "tls_config",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": true,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "243fc102c47c93ec",
+        "type": "mqtt-broker",
+        "name": "LTU Broker",
+        "broker": "43337356b9ae4f75a319d25a767d2bcc.s1.eu.hivemq.cloud",
+        "port": "8883",
+        "tls": "",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": true,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "finland/order",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "54cd1d7247302e7e",
+        "type": "mqtt-broker",
+        "name": "Test Broker",
+        "broker": "0d2a68bf75694cccbdf200cd6cc142ef.s1.eu.hivemq.cloud",
+        "port": "8883",
+        "tls": "",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": true,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "inject_order",
+        "type": "inject",
+        "z": "847f58edcb0aed7b",
+        "name": "Place Order to Luleå",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "{\"order_id\":\" l\",\"order_date\":\"2026-04-02\",\"expected_delivery_date\":\"2026-04-04\",\"order_reference\":\"JOE/MO/02760\",\"tracking_order_id\":\"OEM-2025-00246\",\"lines\":[{\"sku\":\"1002-PN-NKCC\",\"qty\":782},{\"sku\":\"1004-PN-NKCC\",\"qty\":782},{\"sku\":\"1005-PN-NKCC\",\"qty\":782}]}",
+        "payloadType": "json",
+        "x": 310,
+        "y": 160,
+        "wires": [
+            [
+                "mqtt_out_finland",
+                "5ca842c65e4741a5"
+            ]
+        ]
+    },
+    {
+        "id": "mqtt_out_finland",
+        "type": "mqtt out",
+        "z": "847f58edcb0aed7b",
+        "name": "Publish order to  Luleå",
+        "topic": "nkcc2lulea/sales_order/new",
+        "qos": "0",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "finland_broker",
+        "x": 700,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "5ca842c65e4741a5",
+        "type": "debug",
+        "z": "847f58edcb0aed7b",
+        "name": "Order sent from nkcc",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 310,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "232cce7fed82d8f0",
+        "type": "mqtt in",
+        "z": "e1acf67ee08aae11",
+        "name": "Receive order confirmation from Luleå",
+        "topic": "lulea2nkcc/sales_order/confirmation",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "finland_broker",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 316,
+        "y": 89,
+        "wires": [
+            [
+                "4a15e9be2882b6d8"
+            ]
+        ]
+    },
+    {
+        "id": "4a15e9be2882b6d8",
+        "type": "json",
+        "z": "e1acf67ee08aae11",
+        "name": "Parse confirmation json",
+        "property": "payload",
+        "action": "",
+        "pretty": false,
+        "x": 736,
+        "y": 89,
+        "wires": [
+            [
+                "35e001bca37ff7ec"
+            ]
+        ]
+    },
+    {
+        "id": "35e001bca37ff7ec",
+        "type": "debug",
+        "z": "e1acf67ee08aae11",
+        "name": "Confirmation received at nkcc",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 756,
+        "y": 209,
+        "wires": []
+    },
+    {
+        "id": "f06130977cc5ce5a",
+        "type": "mqtt in",
+        "z": "73a0081cceefc6c2",
+        "name": "Receive order confirmation from Luleå",
+        "topic": "lulea/shipment/dispatch",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "finland_broker",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 470,
+        "y": 160,
+        "wires": [
+            [
+                "25f856f624b022c1"
+            ]
+        ]
+    },
+    {
+        "id": "25f856f624b022c1",
+        "type": "json",
+        "z": "73a0081cceefc6c2",
+        "name": "Parse confirmation json",
+        "property": "payload",
+        "action": "",
+        "pretty": false,
+        "x": 930,
+        "y": 160,
+        "wires": [
+            [
+                "97afd9d38e7767bd"
+            ]
+        ]
+    },
+    {
+        "id": "97afd9d38e7767bd",
+        "type": "debug",
+        "z": "73a0081cceefc6c2",
+        "name": "Confirmation received at nkcc",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 930,
+        "y": 280,
+        "wires": []
+    }
+]

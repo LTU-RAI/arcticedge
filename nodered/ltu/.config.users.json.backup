@@ -1,0 +1,64 @@
+{
+    "_": {
+        "editor": {
+            "view": {
+                "view-store-zoom": false,
+                "view-store-position": false,
+                "view-show-grid": true,
+                "view-snap-grid": true,
+                "view-grid-size": 20,
+                "view-node-status": true,
+                "view-node-info-icon": true,
+                "view-node-show-label": true,
+                "view-show-tips": true,
+                "view-show-welcome-tours": true
+            },
+            "tours": {
+                "welcome": "4.1.1"
+            },
+            "dialog": {
+                "export": {
+                    "pretty": true,
+                    "json-view": true
+                }
+            }
+        },
+        "debug": {
+            "filter": "filterSelected",
+            "filteredNodes": [
+                "7050d174d9ae0ed3",
+                "eb0e962d2794611b",
+                "41983e44d136857f",
+                "c1922b5e32288d35",
+                "d5bc8855517e3905",
+                "73445d8dd511f403",
+                "082d38f06c444198",
+                "78275754f8bd2903",
+                "87b2c8f9aafb1fab",
+                "19578d9f511ddfb8",
+                "f6b4e9b8e6c3484a",
+                "7bea5a22a9cb2ef5",
+                "a4d95c6928a83736",
+                "0cf8a4b311e14c7c",
+                "95a922ce376b1fa8",
+                "4feee0fc602cc351",
+                "b0d8febdb8dcf936",
+                "c808dc99a1ff3eb4",
+                "57744503e658589c",
+                "20dbcccb15634819",
+                "0ac8c42ba36b3b3c",
+                "2de9edf9ec03b58f",
+                "f34ca0b7b2d9e426",
+                "40d0f227ef9e9a60",
+                "8378e37015dac7fb",
+                "fbf4c6d698937030",
+                "bce409bddb1f691f",
+                "d0a8c5fcc0dafe68",
+                "942321b546bd9ff8",
+                "04bf259b34ebbb29",
+                "aa34a8ab8363539d",
+                "dc1e1005dd327a9c"
+            ]
+        }
+    }
+}

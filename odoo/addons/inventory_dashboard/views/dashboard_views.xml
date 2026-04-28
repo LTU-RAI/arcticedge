@@ -1,0 +1,57 @@
+<odoo>
+  
+    <!-- ============================= -->
+    <!-- Products & Prices Dashboard -->
+    <!-- ============================= -->
+
+    <!-- Graph: Product Prices -->
+    <record id="view_products_graph" model="ir.ui.view">
+        <field name="name">products.graph</field>
+        <field name="model">product.product</field>
+        <field name="arch" type="xml">
+            <graph string="Products &amp; Prices" type="bar">
+                <field name="list_price" type="measure"/>
+                <field name="name" type="row"/>
+            </graph>
+        </field>
+    </record>
+
+    <!-- Pivot: Product Prices -->
+    <record id="view_products_pivot" model="ir.ui.view">
+        <field name="name">products.pivot</field>
+        <field name="model">product.product</field>
+        <field name="arch" type="xml">
+            <pivot string="Products &amp; Prices">
+                <field name="name" type="row"/>
+                <field name="list_price" type="measure"/>
+                <field name="standard_price" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+
+    <!-- Action for Products & Prices -->
+    <record id="action_products_dashboard" model="ir.actions.act_window">
+        <field name="name">Products &amp; Prices</field>
+        <field name="res_model">product.product</field>
+        <field name="view_mode">graph,pivot</field>
+        <field name="domain">[]</field>
+    </record>
+
+    <!-- ============================= -->
+    <!-- Menu Items -->
+    <!-- ============================= -->
+
+    <menuitem
+        id="menu_inventory_dashboard"
+        name="Inventory Dashboard"
+        parent="stock.menu_stock_root"
+        sequence="10"/>
+
+    <menuitem
+        id="menu_products_dashboard"
+        name="Products &amp; Prices"
+        parent="menu_inventory_dashboard"
+        action="action_products_dashboard"
+        sequence="1"/>
+        
+</odoo>

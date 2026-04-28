@@ -1,0 +1,20 @@
+# Node-RED
+**/node_modules/
+npm-debug.log
+
+# PostgreSQL data
+postgres/data/
+
+# Odoo runtime data
+odoo/data/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

@@ -1,0 +1,84 @@
+services:
+  # === HiveMQ Cloud is external ===
+  # You will not run it here, only connect to it.
+
+  # ============================================================
+  # Node-RED for NKCC (order placement)
+  # ============================================================
+  node_red_nkcc:
+    image: nodered/node-red:latest
+    container_name: node_red_nkcc
+    restart: unless-stopped
+    ports:
+      - "1881:1880"
+    volumes:
+      - ./nodered/nkcc:/data
+    environment:
+      - TZ=Europe/Stockholm
+    networks:
+      - arcticedge_net
+
+  # ============================================================
+  # Node-RED for LTU (order handling, Odoo integration)
+  # ============================================================
+  node_red_ltu:
+    image: nodered/node-red:latest
+    container_name: node_red_ltu
+    restart: unless-stopped
+    ports:
+      - "1882:1880"
+    volumes:
+      - ./nodered/ltu:/data
+    environment:
+      - TZ=Europe/Stockholm
+    depends_on:
+      - odoo
+    networks:
+      - arcticedge_net
+
+  # ============================================================
+  # Odoo (single instance for LTU1 + LTU2 warehouses)
+  # ============================================================
+  odoo:
+    image: odoo:16
+    container_name: odoo_ltu
+    restart: unless-stopped
+    depends_on:
+      - postgres
+    ports:
+      - "8071:8069"
+    environment:
+    - PGHOST=postgres
+    - PGUSER=odoo
+    - PGPASSWORD=odoo
+    - PGDATABASE=ltu_odoo_db
+    volumes:
+      - ./odoo/addons:/mnt/extra-addons
+      - ./odoo/config:/etc/odoo
+      - ./odoo/data:/var/lib/odoo
+      
+    networks:
+      - arcticedge_net
+
+  # ============================================================
+  # PostgreSQL (for Odoo)
+  # ============================================================
+  postgres:
+    image: postgres:15
+    container_name: postgres_ltu
+    restart: unless-stopped
+    environment:
+      - POSTGRES_USER=odoo
+      - POSTGRES_PASSWORD=odoo
+      - POSTGRES_DB=ltu_odoo_db
+    volumes:
+      - ./postgres/data:/var/lib/postgresql/data
+    networks:
+      - arcticedge_net
+
+# ============================================================
+# Shared network
+# ============================================================
+networks:
+  arcticedge_net:
+    driver: bridge

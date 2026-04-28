@@ -1,0 +1,4061 @@
+[
+    {
+        "id": "25f17c6e6ccd964c",
+        "type": "tab",
+        "label": "LTU Subscriber: nkcc -> ltu order received",
+        "disabled": true,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "312327ce83081567",
+        "type": "tab",
+        "label": "Generate Single Quotation",
+        "disabled": true,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "675fa97fee5dafdc",
+        "type": "tab",
+        "label": "Promised delivery date update",
+        "disabled": true,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "4f49ec9e3a968934",
+        "type": "tab",
+        "label": "Confirm Quotation",
+        "disabled": true,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "f602d90e86f27e0a",
+        "type": "tab",
+        "label": "Auto check orders for delivery",
+        "disabled": true,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "1eeeb17a011bc4da",
+        "type": "tab",
+        "label": "Dispatch mock",
+        "disabled": true,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "eccd5da7d0165a63",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "fa827fda12010390",
+        "type": "tab",
+        "label": "Flow 2",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "48ba189ad58a8beb",
+        "type": "tab",
+        "label": "Status",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "tls_config",
+        "type": "tls-config",
+        "name": "HiveMQ TLS",
+        "cert": "",
+        "key": "",
+        "ca": "",
+        "certname": "",
+        "keyname": "",
+        "caname": "",
+        "servername": "",
+        "verifyservercert": true,
+        "alpnprotocol": ""
+    },
+    {
+        "id": "finland_broker",
+        "type": "mqtt-broker",
+        "name": "NKCC broker",
+        "broker": "2e1e3cee18194349943207bb6419f32f.s1.eu.hivemq.cloud",
+        "port": "8883",
+        "tls": "tls_config",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": true,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "243fc102c47c93ec",
+        "type": "mqtt-broker",
+        "name": "LTU Broker",
+        "broker": "43337356b9ae4f75a319d25a767d2bcc.s1.eu.hivemq.cloud",
+        "port": "8883",
+        "tls": "",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": true,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "finland/order",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "4dff26aca6d26cca",
+        "type": "mqtt-broker",
+        "name": "Test Broker",
+        "broker": "0d2a68bf75694cccbdf200cd6cc142ef.s1.eu.hivemq.cloud",
+        "port": "8883",
+        "tls": "",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": true,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "df8dcaea8e78843c",
+        "type": "mqtt-broker",
+        "name": "AIM broker",
+        "broker": "957d012a8bd043e1a837caf8f8915b93.s1.eu.hivemq.cloud",
+        "port": "8883",
+        "tls": "",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": true,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "7050d174d9ae0ed3",
+        "type": "debug",
+        "z": "25f17c6e6ccd964c",
+        "name": "Order received from nkcc",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 460,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "1a706df219ae3d7f",
+        "type": "json",
+        "z": "25f17c6e6ccd964c",
+        "name": "Parse received order's json",
+        "property": "payload",
+        "action": "",
+        "pretty": false,
+        "x": 880,
+        "y": 120,
+        "wires": [
+            [
+                "60b10f1d016f144f"
+            ]
+        ]
+    },
+    {
+        "id": "60b10f1d016f144f",
+        "type": "link out",
+        "z": "25f17c6e6ccd964c",
+        "name": "Send to register order",
+        "mode": "link",
+        "links": [
+            "238738f8417974c9"
+        ],
+        "x": 1165,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "eb0e962d2794611b",
+        "type": "debug",
+        "z": "25f17c6e6ccd964c",
+        "name": "Parsed received order json",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 900,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "dc680f3601cec79d",
+        "type": "mqtt in",
+        "z": "25f17c6e6ccd964c",
+        "name": "Subscribe to nkcc and receive order",
+        "topic": "nkcc2lulea/sales_order/new",
+        "qos": "2",
+        "datatype": "auto",
+        "broker": "finland_broker",
+        "nl": false,
+        "rap": false,
+        "rh": 0,
+        "inputs": 0,
+        "x": 460,
+        "y": 120,
+        "wires": [
+            [
+                "7050d174d9ae0ed3",
+                "1a706df219ae3d7f"
+            ]
+        ]
+    },
+    {
+        "id": "f1b8742cc7ddbef6",
+        "type": "function",
+        "z": "312327ce83081567",
+        "name": "Store original order",
+        "func": "// node.warn(msg);\nmsg.order = msg.payload;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 530,
+        "y": 100,
+        "wires": [
+            [
+                "ea6047e848e439e2"
+            ]
+        ]
+    },
+    {
+        "id": "ea6047e848e439e2",
+        "type": "function",
+        "z": "312327ce83081567",
+        "name": "Set fixed odoo variables",
+        "func": "// node.warn(msg);\nvar nkccCustomerId = 49;\nmsg.customerId = nkccCustomerId;\nlet db = \"ltu_odoo_db\";\nlet username = \"admin\";\nlet password = \"admin\";\n\nflow.set(\"customerId\", nkccCustomerId);\nflow.set(\"db\", db);\nflow.set(\"username\", username);\nflow.set(\"password\", password);\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 550,
+        "y": 160,
+        "wires": [
+            [
+                "5878e989c194cc7c"
+            ]
+        ]
+    },
+    {
+        "id": "5878e989c194cc7c",
+        "type": "function",
+        "z": "312327ce83081567",
+        "name": "Authenticate odoo admin",
+        "func": "let db = flow.get(\"db\");\nlet username = flow.get(\"username\");\nlet password = flow.get(\"password\");\n\nmsg.payload = {\n    jsonrpc: \"2.0\",\n    method: \"call\",\n    params: {\n        service: \"common\",\n        method: \"authenticate\",\n        args: [db, username, password, {}]\n    },\n    id: \"authentication_request_ltu_admin\"\n};\n\nmsg.headers = { \"Content-Type\": \"application/json\" };\nmsg.url = \"http://odoo_ltu:8069/jsonrpc\";\n\nnode.warn(msg);\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 550,
+        "y": 220,
+        "wires": [
+            [
+                "0681447facacc069"
+            ]
+        ]
+    },
+    {
+        "id": "0681447facacc069",
+        "type": "http request",
+        "z": "312327ce83081567",
+        "name": "Login to Odoo",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [
+            {
+                "keyType": "other",
+                "keyValue": "Content-Type",
+                "valueType": "other",
+                "valueValue": "application/json"
+            }
+        ],
+        "x": 540,
+        "y": 280,
+        "wires": [
+            [
+                "3a863017923c4836",
+                "082d38f06c444198"
+            ]
+        ]
+    },
+    {
+        "id": "082d38f06c444198",
+        "type": "debug",
+        "z": "312327ce83081567",
+        "name": "Odoo login response",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 930,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "238738f8417974c9",
+        "type": "link in",
+        "z": "312327ce83081567",
+        "name": "Receive order to register",
+        "links": [
+            "60b10f1d016f144f"
+        ],
+        "x": 245,
+        "y": 100,
+        "wires": [
+            [
+                "f1b8742cc7ddbef6"
+            ]
+        ]
+    },
+    {
+        "id": "87b2c8f9aafb1fab",
+        "type": "debug",
+        "z": "312327ce83081567",
+        "name": "Original Order",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 890,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "3a863017923c4836",
+        "type": "function",
+        "z": "312327ce83081567",
+        "name": "Store Authentication Response",
+        "func": "let userid = msg.payload.result;\n\nflow.set(\"userid\", userid);\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 570,
+        "y": 360,
+        "wires": [
+            [
+                "54bb0d26d023ba62",
+                "f6b4e9b8e6c3484a"
+            ]
+        ]
+    },
+    {
+        "id": "54bb0d26d023ba62",
+        "type": "function",
+        "z": "312327ce83081567",
+        "name": "Search Products by SKU",
+        "func": "// let db = \"ltu_odoo_db\";\nlet order = msg.order;\n\nif (!order || !order.lines || order.lines.length === 0) {\n    node.error(\"Order or order lines missing\");\n    return null;\n}\n\nflow.set(\"originalOrder\", order);\nflow.set(\"expectedLineCount\", order.lines.length);\nflow.set(\"orderLinesTemp\", []);\n\nlet db = flow.get(\"db\");\nlet userid = flow.get(\"userid\");\nlet password = flow.get(\"password\");\n\nnode.warn(userid);\nnode.warn(password);\nnode.warn(db);\n\n// Build product search requests\norder.lines.forEach((line) => {\n    let sku = (line.sku || \"\").trim();\n\n    node.send({\n        payload: {\n            jsonrpc: \"2.0\",\n            method: \"call\",\n            params: {\n                service: \"object\",\n                method: \"execute_kw\",\n                args: [\n                    db,\n                    userid,\n                    password,\n                    \"product.product\",\n                    \"search_read\",\n                    [[[\"default_code\", \"=\", sku]]],\n                    { fields: [\"id\", \"name\", \"list_price\"], limit: 1 }\n                ]\n            },\n            id: `search_product_${sku}`\n        },\n        line,       \n        order,\n        userid\n    });\n});\n\nreturn null; // Prevent double-send\n",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 550,
+        "y": 440,
+        "wires": [
+            [
+                "b65b8ffb27ef63f1",
+                "41983e44d136857f"
+            ]
+        ]
+    },
+    {
+        "id": "f6b4e9b8e6c3484a",
+        "type": "debug",
+        "z": "312327ce83081567",
+        "name": "Saved authentication response",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 960,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "41983e44d136857f",
+        "type": "debug",
+        "z": "312327ce83081567",
+        "name": "debug 5",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 820,
+        "y": 440,
+        "wires": []
+    },
+    {
+        "id": "b65b8ffb27ef63f1",
+        "type": "http request",
+        "z": "312327ce83081567",
+        "name": "Odoo Product Search API",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [
+            {
+                "keyType": "other",
+                "keyValue": "Content-Type",
+                "valueType": "other",
+                "valueValue": "application/json"
+            }
+        ],
+        "x": 570,
+        "y": 540,
+        "wires": [
+            [
+                "07d258a548054830",
+                "19578d9f511ddfb8"
+            ]
+        ]
+    },
+    {
+        "id": "19578d9f511ddfb8",
+        "type": "debug",
+        "z": "312327ce83081567",
+        "name": "Product Search Result",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "x": 850,
+        "y": 540,
+        "wires": []
+    },
+    {
+        "id": "07d258a548054830",
+        "type": "function",
+        "z": "312327ce83081567",
+        "name": "Handle Auth Response",
+        "func": "let collected = flow.get(\"orderLinesTemp\") || [];\nlet totalLines = flow.get(\"expectedLineCount\") || 0;\nlet order = flow.get(\"originalOrder\");\n\n// Ignore messages that are not product search results\nif (!msg.line || !msg.payload || !msg.payload.result) {\n    return null;\n}\n\n// Extract matched product\nlet product = msg.payload.result[0];\nlet line = msg.line;\n\nif (!product) {\n    node.warn(`Product not found for SKU: ${line.sku}`);\n    return null;\n}\n\n// Add this product line to the collected list\ncollected.push({\n    product_id: product.id,\n    name: line.name || line.sku,\n    product_uom_qty: line.qty || 1,\n    price_unit: product.list_price || 0\n});\n\n// Save updated list back into memory\nflow.set(\"orderLinesTemp\", collected);\n\n// Check if ALL product lookups are finished\nif (collected.length === totalLines) {\n\n    // Attach results to msg for next node\n    msg.orderLines = collected;\n    msg.order = order;\n\n    // Cleanup\n    flow.set(\"orderLinesTemp\", null);\n    flow.set(\"expectedLineCount\", null);\n    flow.set(\"originalOrder\", null);\n\n    return msg; // send to Create Draft Quotation node\n}\n\n// Not finished yet. wait for the next product result\nreturn null;\n",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 570,
+        "y": 640,
+        "wires": [
+            [
+                "e2397478960d5d7e",
+                "c1922b5e32288d35"
+            ]
+        ]
+    },
+    {
+        "id": "c1922b5e32288d35",
+        "type": "debug",
+        "z": "312327ce83081567",
+        "name": "debug 6",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 870,
+        "y": 640,
+        "wires": []
+    },
+    {
+        "id": "e2397478960d5d7e",
+        "type": "function",
+        "z": "312327ce83081567",
+        "name": "Create draft quotation",
+        "func": "let order = msg.order;\nlet orderLines = msg.orderLines; // all lines collected\n\nlet db = flow.get(\"db\");\nlet userid = flow.get(\"userid\");\nlet password = flow.get(\"password\");\n\nnode.warn(db);\nnode.warn(userid);\nnode.warn(password);\n\n// Format order lines properly for Odoo\nlet formattedLines = orderLines.map(line => [0, 0, line]);\n\nmsg.payload = {\n    jsonrpc: \"2.0\",\n    method: \"call\",\n    params: {\n        service: \"object\",\n        method: \"execute_kw\",\n        args: [\n            db,\n            userid,\n            password,\n            \"sale.order\",\n            \"create\",\n            [\n                {\n                    partner_id: msg.customerId || flow.get(\"customerId\"),\n                    order_line: formattedLines,\n                    pricelist_id: 1,  // default pricelist\n                    date_order: order.order_date || new Date().toISOString().slice(0, 10),\n                    commitment_date: order.expected_delivery_date,  // expected delivery\n                    client_order_ref: order.order_reference,        // customer reference\n                    name: order.order_id,\n                    origin: order.tracking_order_id\n                }\n            ]\n        ]\n    },\n    id: `create_quotation_${Date.now()}`\n};\n\nmsg.url = \"http://odoo_ltu:8069/jsonrpc\";\nmsg.headers = { \"Content-Type\": \"application/json\" };\nmsg.userid = userid;\nmsg.password = password;\nmsg.db = db;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 560,
+        "y": 720,
+        "wires": [
+            [
+                "331006cb9ce95900",
+                "d5bc8855517e3905"
+            ]
+        ]
+    },
+    {
+        "id": "d5bc8855517e3905",
+        "type": "debug",
+        "z": "312327ce83081567",
+        "name": "debug 7",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 860,
+        "y": 720,
+        "wires": []
+    },
+    {
+        "id": "331006cb9ce95900",
+        "type": "http request",
+        "z": "312327ce83081567",
+        "name": "Quotation",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [
+            {
+                "keyType": "other",
+                "keyValue": "Content-Type",
+                "valueType": "other",
+                "valueValue": "application/json"
+            }
+        ],
+        "x": 500,
+        "y": 800,
+        "wires": [
+            [
+                "8e9d3c577f75bb61",
+                "73445d8dd511f403",
+                "3de676a7021d5204"
+            ]
+        ]
+    },
+    {
+        "id": "73445d8dd511f403",
+        "type": "debug",
+        "z": "312327ce83081567",
+        "name": "debug 8",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 800,
+        "y": 800,
+        "wires": []
+    },
+    {
+        "id": "3de676a7021d5204",
+        "type": "link out",
+        "z": "312327ce83081567",
+        "name": "link out 1",
+        "mode": "link",
+        "links": [
+            "8a1e474985831aa7"
+        ],
+        "x": 735,
+        "y": 980,
+        "wires": []
+    },
+    {
+        "id": "807ef25c39806ab3",
+        "type": "function",
+        "z": "312327ce83081567",
+        "name": "Build order register payload",
+        "func": "let quotation = msg.payload.result[0];\n\nmsg.payload = {\n    event: \"order_registered\",\n    order_id: quotation.name,\n    customer_name: \"NKCC\",\n    order_date: quotation.date_order,  // fetched from Odoo\n    status: \"Order registered\"\n};\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 460,
+        "y": 1120,
+        "wires": [
+            [
+                "78275754f8bd2903",
+                "0310b4648e82b545"
+            ]
+        ]
+    },
+    {
+        "id": "78275754f8bd2903",
+        "type": "debug",
+        "z": "312327ce83081567",
+        "name": "Order register",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 180,
+        "y": 1200,
+        "wires": []
+    },
+    {
+        "id": "8e9d3c577f75bb61",
+        "type": "function",
+        "z": "312327ce83081567",
+        "name": "Order id",
+        "func": "// Use the internal ID returned by Odoo\nlet quotationInternalId = msg.payload.result;\n\nlet db = flow.get(\"db\");\nlet userid = flow.get(\"userid\");\nlet password = flow.get(\"password\");\n\nmsg.payload = {\n    jsonrpc: \"2.0\",\n    method: \"call\",\n    params: {\n        service: \"object\",\n        method: \"execute_kw\",\n        args: [\n            db,\n            userid,\n            password,\n            \"sale.order\",\n            \"read\",\n            [[quotationInternalId]],\n            { fields: [\"name\", \"date_order\"] }  // fetch display name and official order date\n        ]\n    },\n    id: \"read_quotation_\" + Date.now()\n};\n\nmsg.url = \"http://odoo_ltu:8069/jsonrpc\";\nmsg.headers = { \"Content-Type\": \"application/json\" };\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 480,
+        "y": 880,
+        "wires": [
+            [
+                "be10b8b47240f7f4"
+            ]
+        ]
+    },
+    {
+        "id": "be10b8b47240f7f4",
+        "type": "http request",
+        "z": "312327ce83081567",
+        "name": "Order id",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [
+            {
+                "keyType": "other",
+                "keyValue": "Content-Type",
+                "valueType": "other",
+                "valueValue": "application/json"
+            }
+        ],
+        "x": 460,
+        "y": 960,
+        "wires": [
+            [
+                "807ef25c39806ab3"
+            ]
+        ]
+    },
+    {
+        "id": "0310b4648e82b545",
+        "type": "mqtt out",
+        "z": "312327ce83081567",
+        "name": "Publish registration to AIM",
+        "topic": "lulea/neworder",
+        "qos": "2",
+        "retain": "true",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "243fc102c47c93ec",
+        "x": 770,
+        "y": 1120,
+        "wires": []
+    },
+    {
+        "id": "a1f0c9f69bfaa44c",
+        "type": "function",
+        "z": "675fa97fee5dafdc",
+        "name": "Fetch Quotation Details",
+        "func": "let db = msg.db;\nlet userid = msg.userid;\nlet password = msg.password;\n\nnode.warn(userid);\n\nflow.set(\"db\", db);\nflow.set(\"userid\", userid);\nflow.set(\"password\", password);\n\nlet orderId = msg.payload.result; // Order number of recently created order\nif (!orderId) {\n    node.error(\"Did you even create an order quotation?\");\n    return null;\n}\n\nmsg.payload = {\n    jsonrpc: \"2.0\", // using JSON RPC\n    method: \"call\", // I want to call a method in your database\n    params: {\n        service: \"object\", // \n        method: \"execute_kw\",\n        args: [ // We tell odoo exactly what we want\n            db, // Which database we want to fetch from?\n            userid, // What is the user I am going to fetch using?\n            password, // What is the password of this user who logs in to odoo?\n            \"sale.order\", // Now after login, Go to sale.order model inside odoo\n            \"read\", // I want to read something in sale.order model. But what do I want to read?\n            [[orderId]], // This is what I want to read. And what do I want to know about the order?\n            {\n                fields: [ // These things!\n                    \"name\",\n                    \"partner_id\",\n                    \"client_order_ref\",\n                    \"commitment_date\",\n                    \"state\",\n                    \"amount_total\",\n                    \"order_line\",\n                    \"date_order\"\n                ]\n            }\n        ]\n    }\n};\n\nmsg.url = \"http://odoo_ltu:8069/jsonrpc\";// Now we made our package. Where should we deliver this package? Here\nmsg.headers = { \"Content-Type\": \"application/json\" }; // What is the tye of package? JSON\n\nreturn msg; // We are all ready. Send this request to odoo now.",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 450,
+        "y": 260,
+        "wires": [
+            [
+                "1e4b21b1631999a9"
+            ]
+        ]
+    },
+    {
+        "id": "1e4b21b1631999a9",
+        "type": "http request",
+        "z": "675fa97fee5dafdc",
+        "name": "HTTP Request (Fetch Header)",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [
+            {
+                "keyType": "other",
+                "keyValue": "Content-Type",
+                "valueType": "other",
+                "valueValue": "application/json"
+            }
+        ],
+        "x": 450,
+        "y": 320,
+        "wires": [
+            [
+                "ab52c98b1d4a7d8d"
+            ]
+        ]
+    },
+    {
+        "id": "ab52c98b1d4a7d8d",
+        "type": "function",
+        "z": "675fa97fee5dafdc",
+        "name": "Fetch Line Details",
+        "func": "let db = flow.get(\"db\");\nlet userid = flow.get(\"userid\");\nlet password = flow.get(\"password\");\n\nnode.warn(userid);\nnode.warn(password);\nnode.warn(db);\n\nlet order = msg.payload.result[0]; // Odoo returns orders in a list of orders form {order1, order2..}\nif (!order) { // If odoo returned no order\n    node.error(\"Did you even pass the correct order details?\");\n    return null;\n}\n\nmsg.orderHeader = order; // Storing the order details we fetched from odoo in msg's order header field (name, partner id, etc)\n\nif (!order.order_line || order.order_line.length === 0) { // Now, the order might exists, but may have zero order lines, in other words, does the order even have items ordered?\n    msg.fullOrder = { header: order, lines: [] }; // If order has no items, then we don't need to do anything. Just return the header with order info(name, partner id, etc) and order with empty lines\n    return msg;\n}\n\nmsg.payload = {\n    jsonrpc: \"2.0\", // I want to make a JSON RPC to\n    method: \"call\", // A method in your database\n    params: {\n        service: \"object\",\n        method: \"execute_kw\",\n        args: [\n            db, // Which database?\n            userid, // Which user is making the call?\n            password, // Password of the user?\n            \"sale.order.line\", // The place where order item details live\n            \"read\", // Now, I am inside sale.order.line model. I want to read something. Something what?\n            [order.order_line], // These items I want to read\n            {\n                fields: [ // And I want to read these fields for each item of the order\n                    \"product_id\",\n                    \"name\",\n                    \"product_uom_qty\",\n                    \"price_unit\",\n                    \"price_subtotal\"\n                ]\n            }\n        ]\n    }\n};\n\nmsg.url = \"http://odoo_ltu:8069/jsonrpc\"; // The address I want to send my package to\nmsg.headers = { \"Content-Type\": \"application/json\" }; // The package type\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 450,
+        "y": 380,
+        "wires": [
+            [
+                "4ed27c4fb07e98d9"
+            ]
+        ]
+    },
+    {
+        "id": "4ed27c4fb07e98d9",
+        "type": "http request",
+        "z": "675fa97fee5dafdc",
+        "name": "HTTP Request (Fetch Lines)",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [
+            {
+                "keyType": "other",
+                "keyValue": "Content-Type",
+                "valueType": "other",
+                "valueValue": "application/json"
+            }
+        ],
+        "x": 450,
+        "y": 440,
+        "wires": [
+            [
+                "b203213344d7f7ef"
+            ]
+        ]
+    },
+    {
+        "id": "b203213344d7f7ef",
+        "type": "function",
+        "z": "675fa97fee5dafdc",
+        "name": "Merge Order & Lines",
+        "func": "msg.fullOrder = { // Now lets make our gift box\n    header: msg.orderHeader, // The order details: order number, partner id, etc\n    lines: msg.payload.result // Details of each item: product, product name, quantity, etc\n};\nreturn msg; // Okay, I have packed the gift",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 460,
+        "y": 500,
+        "wires": [
+            [
+                "ef881f14a738ea7a"
+            ]
+        ]
+    },
+    {
+        "id": "7bea5a22a9cb2ef5",
+        "type": "debug",
+        "z": "675fa97fee5dafdc",
+        "name": "✅ Full Quotation Details",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "fullOrder",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 770,
+        "y": 500,
+        "wires": []
+    },
+    {
+        "id": "ef881f14a738ea7a",
+        "type": "function",
+        "z": "675fa97fee5dafdc",
+        "name": "Fetch Stock Payload",
+        "func": "// Now we have complete details of order(header and lines)\n// Let's check the stock of every item(product) in the order\n\nlet db = \"ltu_odoo_db\"; // Database\nlet password = \"admin\"; // Password\nlet uid = msg.uid; // User id\n\n// Extract all the item ids from order lines into an array {10,15,20....}\nlet productIds = msg.fullOrder.lines.map(line => line.product_id[0]);\n\nif (productIds.length === 0) { // We check again, if order has no products, we just return and do nothing\n    msg.stockCheck = [];\n    return msg;\n}\n\n// Now, we want to get the stock information of all the above product ids\nmsg.payload = {\n    jsonrpc: \"2.0\",\n    method: \"call\",\n    params: {\n        service: \"object\",\n        method: \"execute_kw\",\n        args: [\n            db,\n            uid,\n            password,\n            \"product.product\", // The model\n            \"read\", // Read from the product.product model\n            [productIds], // For each product id in the array\n            { fields: [\"id\", \"default_code\", \"qty_available\", \"free_qty\"] }, // Fetch these fields. qty available: how many stocks are physically available(may be reserved for another order, etc too)? free qty: how many stocks are actually available(not reserved for anyone)?\n        ]\n    }\n};\n\nmsg.url = \"http://odoo_ltu:8069/jsonrpc\";\nmsg.headers = { \"Content-Type\": \"application/json\" };\n\n// Save order lines for later merging into the stock information for each line(product)\nmsg.orderLines = msg.fullOrder.lines;\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 460,
+        "y": 560,
+        "wires": [
+            [
+                "53c281eedaeeaff4"
+            ]
+        ]
+    },
+    {
+        "id": "8a1e474985831aa7",
+        "type": "link in",
+        "z": "675fa97fee5dafdc",
+        "name": "link in 2",
+        "links": [
+            "3de676a7021d5204"
+        ],
+        "x": 295,
+        "y": 180,
+        "wires": [
+            [
+                "a1f0c9f69bfaa44c"
+            ]
+        ]
+    },
+    {
+        "id": "53c281eedaeeaff4",
+        "type": "http request",
+        "z": "675fa97fee5dafdc",
+        "name": "Fetch Stock Levels",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 470,
+        "y": 620,
+        "wires": [
+            [
+                "6460a4a52eab2d00"
+            ]
+        ]
+    },
+    {
+        "id": "e41eb73e25dc90db",
+        "type": "function",
+        "z": "675fa97fee5dafdc",
+        "name": "Merge Stock with Order",
+        "func": "// Ensure required data exists\nlet stockData = (msg.stockData && msg.stockData.result) || [];\nlet minQtyData = (msg.minQtyData && msg.minQtyData.result) || [];\nlet orderLines = msg.orderLines || [];\n\n// Map product_id → min_qty safely\nlet minQtyMap = {};\nfor (let row of minQtyData) {\n    if (row.product_id && row.product_id.length > 0) {\n        minQtyMap[row.product_id[0]] = row.product_min_qty || 0;\n    }\n}\n\n// Map product_id → free_qty safely\nlet stockMap = {};\nfor (let stock of stockData) {\n    if (stock && stock.id != null) {\n        stockMap[stock.id] = stock.free_qty || 0;\n    }\n}\n\n// Build stock check for all order lines\nmsg.stockCheck = orderLines.map(line => {\n    if (!line.product_id || line.product_id.length === 0) {\n        return {\n            product: \"UNKNOWN\",\n            ordered: line.product_uom_qty || 0,\n            free_qty: 0,\n            min_qty: 0,\n            status: \"INSUFFICIENT\"\n        };\n    }\n\n    let prodId = line.product_id[0];\n    let prodName = line.product_id[1] || \"UNKNOWN\";\n\n    let available = stockMap[prodId] || 0;\n    let minQty = minQtyMap[prodId] || 0;\n\n    let status = line.product_uom_qty <= (available - minQty) ? \"OK\" : \"INSUFFICIENT\";\n\n    return {\n        product: prodName,\n        ordered: line.product_uom_qty || 0,\n        free_qty: available,\n        min_qty: minQty,\n        status: status\n    };\n});\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 690,
+        "y": 1180,
+        "wires": [
+            [
+                "3af9879b67534328"
+            ]
+        ]
+    },
+    {
+        "id": "8870da4c37e42f7e",
+        "type": "function",
+        "z": "675fa97fee5dafdc",
+        "name": "Prepare min qty payload",
+        "func": "let db = \"ltu_odoo_db\";\nlet uid = msg.uid;\nlet password = \"admin\";\n\n// Fetch product ids from order lines into an array {10,15,20}\nlet productIds = msg.fullOrder.lines.map(line => line.product_id[0]);\n\n// JSON-RPC payload to fetch orderpoints\nmsg.payload = {\n    jsonrpc: \"2.0\",\n    method: \"call\",\n    params: {\n        service: \"object\",\n        method: \"execute_kw\",\n        args: [\n            db,\n            uid,\n            password,\n            \"stock.warehouse.orderpoint\", // Model where odoo stores minimum stock rules(If product stock goes below this quantity, automatically place product reorder)\n            \"search_read\", // Search and Read minimum stock rules for the product\n            [[[\"product_id\", \"in\", productIds]]],  // gives me minimum stock rules only for the products in the product array\n            { fields: [\"product_id\", \"product_min_qty\"] } // fields we want for each product\n        ]\n    }\n};\n\nmsg.url = \"http://odoo_ltu:8069/jsonrpc\";\nmsg.headers = { \"Content-Type\": \"application/json\" };\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 470,
+        "y": 740,
+        "wires": [
+            [
+                "3e168549bca5aff9"
+            ]
+        ]
+    },
+    {
+        "id": "3e168549bca5aff9",
+        "type": "http request",
+        "z": "675fa97fee5dafdc",
+        "name": "Fetch MinQty",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 470,
+        "y": 820,
+        "wires": [
+            [
+                "2c52d940463cc81a",
+                "4feee0fc602cc351"
+            ]
+        ]
+    },
+    {
+        "id": "470412c92ead55c4",
+        "type": "function",
+        "z": "675fa97fee5dafdc",
+        "name": "Merge min qty with stock check",
+        "func": "// Ensure we have all necessary data\nlet stockData = (msg.stockData && msg.stockData.result) || [];\nlet minQtyData = (msg.minQtyData && msg.minQtyData.result) || [];\nlet orderLines = msg.orderLines || [];\n\n// Map product_id to min quantity\nlet minQtyMap = {};\nfor (let row of minQtyData) {\n    if (row.product_id && row.product_id.length > 0) {\n        minQtyMap[row.product_id[0]] = row.product_min_qty || 0;  // note Odoo field might be product_min_qty\n    }\n}\n\nmsg.stockCheck = orderLines.map(line => {\n    // let prodId = line.product_id[0];\n    let prodId = line.product_product_id ? line.product_product_id[0] : line.product_id[0];\n\n    // let stock = stockData.find(p => p.id === prodId);\n    let stock = stockData.find(p => p.id === prodId);\n\n    // let minQty = minQtyMap[prodId] || 0;\n    let minQty = Number(minQtyMap[prodId] || 0);\n\n    // let available = stock ? stock.free_qty : 0;\n    let available = stock ? Number(stock.free_qty) : 0;\n\n    let status = line.product_uom_qty <= (available - minQty) ? \"OK\" : \"INSUFFICIENT\";\n\n    return {\n        product: line.product_id[1],\n        ordered: line.product_uom_qty,\n        free_qty: available,\n        min_qty: minQty,\n        status: status\n    };\n});\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 710,
+        "y": 1120,
+        "wires": [
+            [
+                "e41eb73e25dc90db"
+            ]
+        ]
+    },
+    {
+        "id": "b0d8febdb8dcf936",
+        "type": "debug",
+        "z": "675fa97fee5dafdc",
+        "name": "Min qty",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 680,
+        "y": 880,
+        "wires": []
+    },
+    {
+        "id": "3af9879b67534328",
+        "type": "function",
+        "z": "675fa97fee5dafdc",
+        "name": "Promise delivery date",
+        "func": "// Ensure stockCheck and orderHeader exist\nif (!msg.stockCheck || !msg.orderHeader) {\n    node.error(\"Missing stockCheck or orderHeader\");\n    return null;\n}\n\n// Check if all SKUs have enough stock\nlet allAvailable = msg.stockCheck.every(line => line.ordered <= line.free_qty);\n\n// Get the quotation date (date_order) from orderHeader\nlet quotationDate = msg.orderHeader.date_order; // assuming it's a string like '2025-10-29'\nif (!quotationDate) {\n    node.error(\"Missing date_order in sale.order\");\n    return null;\n}\n\n// node.warn(`StockCheck at start: ${JSON.stringify(msg.stockCheck)}`);\n\n// Convert quotationDate to JS Date\n// let qDate = new Date(quotationDate);\n\n// Set promised delivery date\nlet promisedDate;\n// if (allAvailable) {\n//     promisedDate = qDate; // use the same date\n// } else {\n//     promisedDate = new Date(qDate);\n//     promisedDate.setDate(promisedDate.getDate() + 7); // add 7 days\n// }\nlet qDate = new Date(msg.order.expected_delivery_date);\npromisedDate = qDate; // use the same date for now\n\n// Format as YYYY-MM-DD for Odoo\nlet yyyy = promisedDate.getFullYear();\nlet mm = String(promisedDate.getMonth() + 1).padStart(2, '0');\nlet dd = String(promisedDate.getDate()).padStart(2, '0');\nmsg.promised_delivery_date = `${yyyy}-${mm}-${dd}`;\n\n// Optionally, you can prepare a payload to update the sale.order\nmsg.payload = {\n    jsonrpc: \"2.0\",\n    method: \"call\",\n    params: {\n        service: \"object\",\n        method: \"execute_kw\",\n        args: [\n            \"ltu_odoo_db\",\n            msg.uid,\n            \"admin\",\n            \"sale.order\",\n            \"write\",\n            [[msg.orderHeader.id], { promised_delivery_date: msg.promised_delivery_date }]\n        ]\n    }\n};\n\nmsg.url = \"http://odoo_ltu:8069/jsonrpc\";\nmsg.headers = { \"Content-Type\": \"application/json\" };\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 700,
+        "y": 1240,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "33ce293058083f8b",
+        "type": "http request",
+        "z": "675fa97fee5dafdc",
+        "name": "Fetch Stock Levels",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 510,
+        "y": 1340,
+        "wires": [
+            [
+                "f3329c4e478007fe"
+            ]
+        ]
+    },
+    {
+        "id": "f3329c4e478007fe",
+        "type": "link out",
+        "z": "675fa97fee5dafdc",
+        "name": "link out 2",
+        "mode": "link",
+        "links": [
+            "f58361ba30f5aa9a"
+        ],
+        "x": 685,
+        "y": 1340,
+        "wires": []
+    },
+    {
+        "id": "0cf8a4b311e14c7c",
+        "type": "debug",
+        "z": "675fa97fee5dafdc",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 680,
+        "y": 680,
+        "wires": []
+    },
+    {
+        "id": "6460a4a52eab2d00",
+        "type": "function",
+        "z": "675fa97fee5dafdc",
+        "name": "function 2",
+        "func": "// Node-RED Function after product.product call\nmsg.stockInfo = msg.payload.result || [];  // save separately\nnode.warn(msg.stockInfo);\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 460,
+        "y": 680,
+        "wires": [
+            [
+                "8870da4c37e42f7e"
+            ]
+        ]
+    },
+    {
+        "id": "2c52d940463cc81a",
+        "type": "function",
+        "z": "675fa97fee5dafdc",
+        "name": "function 3",
+        "func": "// Merge stock info and min qty into order lines\nlet stockInfo = msg.stockInfo || [];          // From product.product\nlet orderpoints = msg.payload.result || [];   // From stock.warehouse.orderpoint\n\nmsg.fullOrder.lines = msg.fullOrder.lines.map(line => {\n    let stock = stockInfo.find(s => s.id === line.product_id[0]) || {};\n    let op = orderpoints.find(o => o.product_id[0] === line.product_id[0]) || {};\n\n    return {\n        ...line,                           // original order line\n        stock_qty_available: stock.qty_available || 0,\n        stock_free_qty: stock.free_qty || 0,\n        product_min_qty: op.product_min_qty || 0\n    };\n});\n\nnode.warn(msg.fullOrder.lines);\n\n// msg.fullOrder already has header\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 460,
+        "y": 880,
+        "wires": [
+            [
+                "b0d8febdb8dcf936",
+                "ec9744f87387d770"
+            ]
+        ]
+    },
+    {
+        "id": "4feee0fc602cc351",
+        "type": "debug",
+        "z": "675fa97fee5dafdc",
+        "name": "debug 9",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 670,
+        "y": 820,
+        "wires": []
+    },
+    {
+        "id": "c10d20459ee11c95",
+        "type": "function",
+        "z": "675fa97fee5dafdc",
+        "name": "function 1",
+        "func": "// Ensure fullOrder exists\nif (!msg.fullOrder || !msg.fullOrder.lines || !msg.fullOrder.header) {\n    node.error(\"Missing fullOrder, order lines, or header\");\n    return null;\n}\n\nlet orderHeader = msg.fullOrder.header;\nlet orderLines = msg.fullOrder.lines;\n\n// Check if all SKUs have enough stock compared to ordered quantity and min qty\nlet allAvailable = orderLines.every(line => {\n    let requiredQty = line.product_uom_qty + line.product_min_qty; // consider min qty as buffer\n    return (line.stock_free_qty || 0) >= requiredQty;\n});\n\n// Get the quotation or expected delivery date\nlet quotationDateStr = orderHeader.expected_delivery_date || orderHeader.date_order;\nif (!quotationDateStr) {\n    node.error(\"Missing expected_delivery_date or date_order in sale.order\");\n    return null;\n}\n\n// Convert to JS Date\nlet qDate = new Date(quotationDateStr);\n\n// Determine promised delivery date\nlet promisedDate = new Date(qDate);\nif (!allAvailable) {\n    promisedDate.setDate(promisedDate.getDate() + 7); // add 7 days if stock is not sufficient\n}\n\n// Format as YYYY-MM-DD for Odoo\nlet yyyy = promisedDate.getFullYear();\nlet mm = String(promisedDate.getMonth() + 1).padStart(2, '0');\nlet dd = String(promisedDate.getDate()).padStart(2, '0');\nmsg.promised_delivery_date = `${yyyy}-${mm}-${dd}`;\n\n// Prepare payload to update the sale.order in Odoo\nmsg.payload = {\n    jsonrpc: \"2.0\",\n    method: \"call\",\n    params: {\n        service: \"object\",\n        method: \"execute_kw\",\n        args: [\n            \"ltu_odoo_db\",\n            msg.uid,\n            \"admin\",\n            \"sale.order\",\n            \"write\",\n            [[orderHeader.id], { promised_delivery_date: msg.promised_delivery_date }]\n        ]\n    }\n};\n\nmsg.url = \"http://odoo_ltu:8069/jsonrpc\";\nmsg.headers = { \"Content-Type\": \"application/json\" };\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 460,
+        "y": 1020,
+        "wires": [
+            [
+                "a4d95c6928a83736"
+            ]
+        ]
+    },
+    {
+        "id": "a4d95c6928a83736",
+        "type": "debug",
+        "z": "675fa97fee5dafdc",
+        "name": "debug 10",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 630,
+        "y": 960,
+        "wires": []
+    },
+    {
+        "id": "ec9744f87387d770",
+        "type": "function",
+        "z": "675fa97fee5dafdc",
+        "name": "function 4",
+        "func": "// Ensure fullOrder exists\nif (!msg.fullOrder || !msg.fullOrder.lines || !msg.fullOrder.header) {\n    node.error(\"Missing fullOrder, order lines, or header\");\n    return null;\n}\n\nlet orderHeader = msg.fullOrder.header;\nlet orderLines = msg.fullOrder.lines;\n\n// Get the order date\nlet orderDateStr = orderHeader.date_order;\nif (!orderDateStr) {\n    node.error(\"Missing date_order in sale.order\");\n    return null;\n}\n\n// Convert to JS Date\nlet orderDate = new Date(orderDateStr);\n\n// Determine promised delivery date as 3 days from order date\nlet promisedDate = new Date(orderDate);\npromisedDate.setDate(promisedDate.getDate() + 4);\n\n// Format as YYYY-MM-DD for Odoo\nlet yyyy = promisedDate.getFullYear();\nlet mm = String(promisedDate.getMonth() + 1).padStart(2, '0');\nlet dd = String(promisedDate.getDate()).padStart(2, '0');\nmsg.promised_delivery_date = `${yyyy}-${mm}-${dd}`;\n\n// Prepare payload to update the sale.order in Odoo\nmsg.payload = {\n    jsonrpc: \"2.0\",\n    method: \"call\",\n    params: {\n        service: \"object\",\n        method: \"execute_kw\",\n        args: [\n            \"ltu_odoo_db\",\n            msg.userid,\n            \"admin\",\n            \"sale.order\",\n            \"write\",\n            [[orderHeader.id], { promised_delivery_date: msg.promised_delivery_date }]\n        ]\n    }\n};\n\nmsg.url = \"http://odoo_ltu:8069/jsonrpc\";\nmsg.headers = { \"Content-Type\": \"application/json\" };\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 190,
+        "y": 1120,
+        "wires": [
+            [
+                "33ce293058083f8b",
+                "c808dc99a1ff3eb4"
+            ]
+        ]
+    },
+    {
+        "id": "c808dc99a1ff3eb4",
+        "type": "debug",
+        "z": "675fa97fee5dafdc",
+        "name": "promised delivery",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 380,
+        "y": 1140,
+        "wires": []
+    },
+    {
+        "id": "f58361ba30f5aa9a",
+        "type": "link in",
+        "z": "4f49ec9e3a968934",
+        "name": "link in 1",
+        "links": [
+            "f3329c4e478007fe"
+        ],
+        "x": 225,
+        "y": 120,
+        "wires": [
+            [
+                "289f1833a164954c"
+            ]
+        ]
+    },
+    {
+        "id": "289f1833a164954c",
+        "type": "function",
+        "z": "4f49ec9e3a968934",
+        "name": "Confirm quotation",
+        "func": "node.warn(\"Confirm node triggered at \" + Date.now());\n\n// Get the created quotation ID\nmsg.orderName = msg.orderHeader.name;\nmsg.quotationId = msg.orderHeader.id;\nlet quotationId = msg.quotationId; // now using the real number\n\nif (!quotationId) {\n    node.error(\"Quotation ID not found. Cannot confirm.\");\n    return null;\n}\n\nif (typeof quotationId !== \"number\") {\n    node.error(`Invalid quotation ID: ${quotationId}`);\n    return null;\n}\n\nlet db = \"ltu_odoo_db\";\nlet uid = msg.userid;\nlet password = \"admin\";\n\nnode.warn(db);\nnode.warn(uid);\nnode.warn(password);\n\nmsg.payload = {\n    jsonrpc: \"2.0\",\n    method: \"call\",\n    params: {\n        service: \"object\",\n        method: \"execute_kw\",\n        args: [\n            db,\n            uid,\n            password,\n            \"sale.order\",       // model\n            \"action_confirm\",   // method to confirm quotation\n            [[quotationId]]     // list of quotation IDs\n        ]\n    },\n    id: `confirm_quotation_${quotationId}_${Date.now()}`\n};\n\nmsg.url = \"http://odoo_ltu:8069/jsonrpc\";\nmsg.headers = { \"Content-Type\": \"application/json\" };\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 120,
+        "wires": [
+            [
+                "5e9997fc099045b5"
+            ]
+        ]
+    },
+    {
+        "id": "5e9997fc099045b5",
+        "type": "http request",
+        "z": "4f49ec9e3a968934",
+        "name": "Confirm",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [
+            {
+                "keyType": "other",
+                "keyValue": "Content-Type",
+                "valueType": "other",
+                "valueValue": "application/json"
+            }
+        ],
+        "x": 420,
+        "y": 220,
+        "wires": [
+            [
+                "e68d1769a38ec9f1",
+                "5bcd39ea32464c48"
+            ]
+        ]
+    },
+    {
+        "id": "9c39e2dcb08ec347",
+        "type": "mqtt out",
+        "z": "4f49ec9e3a968934",
+        "name": "Publish Confirmation to NKCC",
+        "topic": "lulea2nkcc/sales_order/confirmation",
+        "qos": "1",
+        "retain": "true",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "243fc102c47c93ec",
+        "x": 450,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "e68d1769a38ec9f1",
+        "type": "function",
+        "z": "4f49ec9e3a968934",
+        "name": "Build confirmation payload",
+        "func": "let order = msg.order; // original order stored earlier\n// node.warn(order);\n\nif (!order) {\n    node.error(\"Original order missing. Cannot prepare confirmation.\");\n    return null;\n}\n\nmsg.payload = {\n    order_id: order.order_id || `NKCC-${new Date().getFullYear()}-${msg.payload.result}`,\n    order_date: order.order_date || new Date().toISOString().slice(0, 10),\n    expected_delivery_date: order.expected_delivery_date || new Date().toISOString().slice(0, 10),\n    promised_delivery_date: msg.promised_delivery_date || order.expected_delivery_date || new Date().toISOString().slice(0, 10),\n    notes: order.notes || \"Order confirmed\",\n    tracking_order_id : order.tracking_order_id\n};\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 480,
+        "y": 300,
+        "wires": [
+            [
+                "9c39e2dcb08ec347",
+                "20dbcccb15634819"
+            ]
+        ]
+    },
+    {
+        "id": "20dbcccb15634819",
+        "type": "debug",
+        "z": "4f49ec9e3a968934",
+        "name": "Confirmation payload",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 850,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "5bcd39ea32464c48",
+        "type": "debug",
+        "z": "4f49ec9e3a968934",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 650,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "inject_orders",
+        "type": "inject",
+        "z": "f602d90e86f27e0a",
+        "name": "Trigger Order Validation",
+        "props": [],
+        "repeat": "60",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 1,
+        "topic": "",
+        "x": 270,
+        "y": 60,
+        "wires": [
+            [
+                "5e276eaefeb158ec"
+            ]
+        ]
+    },
+    {
+        "id": "5e276eaefeb158ec",
+        "type": "function",
+        "z": "f602d90e86f27e0a",
+        "name": "Odoo login",
+        "func": "msg.payload = {\n    jsonrpc: \"2.0\",\n    id: Date.now(),\n    method: \"call\",\n    params: {\n        service: \"common\",\n        method: \"login\",\n        args: [\"ltu_odoo_db\", \"admin\", \"admin\"]\n    }\n};\nmsg.url = \"http://odoo_ltu:8069/jsonrpc\";\nmsg.headers = { \"Content-Type\": \"application/json\" };\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 550,
+        "y": 60,
+        "wires": [
+            [
+                "c26611b6f4d931fd"
+            ]
+        ]
+    },
+    {
+        "id": "c26611b6f4d931fd",
+        "type": "http request",
+        "z": "f602d90e86f27e0a",
+        "name": "Odoo login",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 550,
+        "y": 120,
+        "wires": [
+            [
+                "1cb3440affb8492a"
+            ]
+        ]
+    },
+    {
+        "id": "1cb3440affb8492a",
+        "type": "function",
+        "z": "f602d90e86f27e0a",
+        "name": "Odoo uid",
+        "func": "// msg.payload.result contains the UID\nif (!msg.payload || !msg.payload.result) {\n    // node.error(\"❌ Login failed: no UID returned.\");\n    return null;\n}\n\n// Save UID in flow context\n// flow.set('uid', msg.payload.result);\n// Save login result into Node-RED memory\nflow.set(\"odoo_uid\", msg.payload.result);\n\nnode.status({fill:\"green\",shape:\"dot\",text:`UID stored: ${msg.payload.result}`});\nmsg.payload = \"Login successful. UID stored: \" + msg.payload.result;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 560,
+        "y": 180,
+        "wires": [
+            [
+                "91e1912efe9bbaa5"
+            ]
+        ]
+    },
+    {
+        "id": "91e1912efe9bbaa5",
+        "type": "function",
+        "z": "f602d90e86f27e0a",
+        "name": "Prepare fetch payload for sales orders",
+        "func": "// Odoo credentials\nlet db = 'ltu_odoo_db';\nlet uid = flow.get('odoo_uid') || msg.uid;\nlet password = 'admin';\n\nif(!uid){ // node.error('Missing uid in flow context'); return null; \n}\n\nmsg.uid = uid;\n\n// Fetch sale orders with state 'sale' (confirmed quotations)\n// msg.payload = {\n//     jsonrpc: \"2.0\",\n//     id: Date.now(),\n//     method: \"call\",\n//     params: {\n//         service: \"object\",\n//         method: \"execute_kw\",\n//         args: [\n//             db,\n//             uid,\n//             password,\n//             'sale.order',\n//             'search_read',\n//             [\n//                 [\n//                     ['state','=', 'sale'],  // confirmed\n                    // ['picking_ids.state','!=','done']  // at least one picking not done\n//                 ]\n//             ],\n//             { fields: ['name', 'partner_id', 'date_order', 'commitment_date', 'amount_total', 'order_line'] }\n//         ]\n//     }\n// };\n\n// msg.url = \"http://odoo_ltu:8069/jsonrpc\";\n// msg.headers = { \"Content-Type\": \"application/json\" };\n\n// return msg;\n\nmsg.payload = {\n    jsonrpc: \"2.0\",\n    id: Date.now(),\n    method: \"call\",\n    params: {\n        service: \"object\",\n        method: \"execute_kw\",\n        args: [\n            db,\n            uid,\n            password,\n            'sale.order',\n            'search_read',\n            [\n                 [['state','=', 'sale']]  // confirmed orders only\n            ],\n            { \n                fields: [\n                    'name', \n                    'partner_id', \n                    'date_order', \n                    'commitment_date', \n                    'amount_total', \n                    'order_line',      // IDs of order lines\n                    'state', \n                    'picking_ids',      // IDs of pickings\n                    'origin'\n                ]\n            }\n        ]\n    }\n};\n\nmsg.url = \"http://odoo_ltu:8069/jsonrpc\";\nmsg.headers = { \"Content-Type\": \"application/json\" };\nmsg.fetching = \"orders\";\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 610,
+        "y": 240,
+        "wires": [
+            [
+                "fetch_orders"
+            ]
+        ]
+    },
+    {
+        "id": "fetch_orders",
+        "type": "http request",
+        "z": "f602d90e86f27e0a",
+        "name": "Fetch Sales Orders",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 570,
+        "y": 300,
+        "wires": [
+            [
+                "1f12408174fb35a5"
+            ]
+        ]
+    },
+    {
+        "id": "fetch_picking_details",
+        "type": "function",
+        "z": "f602d90e86f27e0a",
+        "name": "Fetch Picking Details",
+        "func": "let db = 'ltu_odoo_db';\nlet uid = flow.get('odoo_uid');\nlet password = 'admin';\nlet picking_id = msg.payload;\n\nmsg.payload = {\n    jsonrpc: \"2.0\",\n    method: \"call\",\n    params: {\n        service: \"object\",\n        method: \"execute_kw\",\n        args: [\n            db,\n            uid,\n            password,\n            \"stock.picking\",\n            \"read\",\n            [[picking_id]],\n            { fields: ['id','name','state'] }\n        ]\n    },\n    id: Date.now()\n};\n\nmsg.url = \"http://odoo_ltu:8069/jsonrpc\";\nmsg.headers = { \"Content-Type\": \"application/json\" };\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 580,
+        "y": 460,
+        "wires": [
+            [
+                "cecf8eb8883f915a"
+            ]
+        ]
+    },
+    {
+        "id": "filter_ready_pickings",
+        "type": "function",
+        "z": "f602d90e86f27e0a",
+        "name": "Filter Ready/Assigned Pickings",
+        "func": "// let picking = msg.payload.result[0];\n\n// if(picking.state === 'assigned' || picking.state === 'ready'){\n//     msg.picking_id = picking.id;\n//     return msg;\n// } else {\n//     return null; // skip pickings not ready\n// }\n\n// ensure structure exists and has something\nif (!msg.payload || !Array.isArray(msg.payload.result) || msg.payload.result.length === 0) {\n    // nothing to process — skip\n    return null;\n}\n\nlet picking = msg.payload.result[0];\n\nif (picking.state === 'assigned' || picking.state === 'ready') {\n    msg.picking_id = picking.id;\n    return msg;\n} else {\n    return null;\n}\n",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 570,
+        "y": 600,
+        "wires": [
+            [
+                "f148f6e485637934"
+            ]
+        ]
+    },
+    {
+        "id": "bce409bddb1f691f",
+        "type": "debug",
+        "z": "f602d90e86f27e0a",
+        "name": "Ready picking ids debug",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 880,
+        "y": 600,
+        "wires": []
+    },
+    {
+        "id": "cecf8eb8883f915a",
+        "type": "http request",
+        "z": "f602d90e86f27e0a",
+        "name": "Fetch picking details post",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 590,
+        "y": 520,
+        "wires": [
+            [
+                "8378e37015dac7fb",
+                "filter_ready_pickings"
+            ]
+        ]
+    },
+    {
+        "id": "8378e37015dac7fb",
+        "type": "debug",
+        "z": "f602d90e86f27e0a",
+        "name": "Picking id details debug",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 890,
+        "y": 520,
+        "wires": []
+    },
+    {
+        "id": "f148f6e485637934",
+        "type": "function",
+        "z": "f602d90e86f27e0a",
+        "name": "Fetch move lines of picking",
+        "func": "let db = 'ltu_odoo_db';\nlet uid = flow.get('odoo_uid');\nlet password = 'admin';\nlet picking_id = msg.picking_id;\n\nmsg.payload = {\n    jsonrpc: \"2.0\",\n    method: \"call\",\n    params: {\n        service: \"object\",\n        method: \"execute_kw\",\n        args: [\n            db,\n            uid,\n            password,\n            \"stock.move.line\",\n            \"search_read\",\n            [[[\"picking_id\", \"=\", picking_id]]], // get all move lines for this picking\n            { fields: [\"id\",\"reserved_qty\",\"product_uom_id\"] }\n        ]\n    },\n    id: Date.now()\n};\n\nmsg.url = \"http://odoo_ltu:8069/jsonrpc\";\nmsg.headers = { \"Content-Type\": \"application/json\" };\nmsg.next_step = \"write_move_lines\";  // custom flag for next function\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 600,
+        "y": 660,
+        "wires": [
+            [
+                "bfa50e1e749ae45d"
+            ]
+        ]
+    },
+    {
+        "id": "bfa50e1e749ae45d",
+        "type": "http request",
+        "z": "f602d90e86f27e0a",
+        "name": "Fetch move lines of picking",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 620,
+        "y": 740,
+        "wires": [
+            [
+                "a2088caef9b3888a"
+            ]
+        ]
+    },
+    {
+        "id": "f34ca0b7b2d9e426",
+        "type": "debug",
+        "z": "f602d90e86f27e0a",
+        "name": "Move lines of picking",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 930,
+        "y": 740,
+        "wires": []
+    },
+    {
+        "id": "a2088caef9b3888a",
+        "type": "function",
+        "z": "f602d90e86f27e0a",
+        "name": "Move lines write payload",
+        "func": "// Odoo credentials\nlet db = 'ltu_odoo_db';\nlet uid = flow.get('odoo_uid');\nlet password = 'admin';\n\n// Move lines from previous node\nlet move_lines = msg.payload.result;\n\nif (!move_lines || move_lines.length === 0) {\n    // node.warn(\"No move lines found for this picking.\");\n    return null;\n}\n\n// Prepare write payload: set 'qty_done' = 'reserved_qty'\nlet updates = move_lines.map(ml => ({\n    id: ml.id,\n    qty_done: ml.reserved_qty\n}));\n\nmsg.payload = {\n    jsonrpc: \"2.0\",\n    id: Date.now(),\n    method: \"call\",\n    params: {\n        service: \"object\",\n        method: \"execute_kw\",\n        args: [\n            db,\n            uid,\n            password,\n            \"stock.move.line\",\n            \"write\",\n            [updates.map(u => u.id), { qty_done: updates[0].qty_done }] \n            // If all move lines have same qty, otherwise handle individually below\n        ]\n    }\n};\n\nmsg.url = \"http://odoo_ltu:8069/jsonrpc\";\nmsg.headers = { \"Content-Type\": \"application/json\" };\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 630,
+        "y": 820,
+        "wires": [
+            [
+                "ee6b97f2329469bc"
+            ]
+        ]
+    },
+    {
+        "id": "ee6b97f2329469bc",
+        "type": "http request",
+        "z": "f602d90e86f27e0a",
+        "name": "Write move lines",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 600,
+        "y": 887,
+        "wires": [
+            [
+                "1fcbadc8e721d27f"
+            ]
+        ]
+    },
+    {
+        "id": "942321b546bd9ff8",
+        "type": "debug",
+        "z": "f602d90e86f27e0a",
+        "name": "Write move lines debug",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 930,
+        "y": 880,
+        "wires": []
+    },
+    {
+        "id": "1fcbadc8e721d27f",
+        "type": "function",
+        "z": "f602d90e86f27e0a",
+        "name": "Validate picking payload",
+        "func": "// Odoo credentials\nlet db = 'ltu_odoo_db';\nlet uid = flow.get('odoo_uid');\nlet password = 'admin';\n\n// The picking_id should be passed from previous node\nlet picking_id = msg.picking_id;\n\nif (!picking_id) {\n    // node.error(\"No picking_id provided!\");\n    return null;\n}\n\nmsg.payload = {\n    jsonrpc: \"2.0\",\n    id: Date.now(),\n    method: \"call\",\n    params: {\n        service: \"object\",\n        method: \"execute_kw\",\n        args: [\n            db,\n            uid,\n            password,\n            \"stock.picking\",\n            \"button_validate\",\n            [[picking_id]]  // Validate this picking\n        ]\n    }\n};\n\nmsg.url = \"http://odoo_ltu:8069/jsonrpc\";\nmsg.headers = { \"Content-Type\": \"application/json\" };\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 650,
+        "y": 940,
+        "wires": [
+            [
+                "fee69c077dde7484"
+            ]
+        ]
+    },
+    {
+        "id": "fee69c077dde7484",
+        "type": "http request",
+        "z": "f602d90e86f27e0a",
+        "name": "Validate picking",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 600,
+        "y": 1000,
+        "wires": [
+            [
+                "12f9508921d07d8c",
+                "d0a8c5fcc0dafe68"
+            ]
+        ]
+    },
+    {
+        "id": "d0a8c5fcc0dafe68",
+        "type": "debug",
+        "z": "f602d90e86f27e0a",
+        "name": "Validate picking debug",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 860,
+        "y": 1000,
+        "wires": []
+    },
+    {
+        "id": "12f9508921d07d8c",
+        "type": "function",
+        "z": "f602d90e86f27e0a",
+        "name": "Prepare dispatch payload",
+        "func": "let picking_id = msg.picking_id;\nlet order = flow.get(\"order_by_picking_\" + picking_id);\n\nif (!order) {\n    // node.error(\"No stored order found for picking: \" + picking_id);\n    return null;\n}\n\n// promised delivery date already available in sale.order\nlet confirmation = {\n    order_id: order.name,\n    promised_delivery_date: order.commitment_date,   // or delivery lead date\n    origin: order.origin\n};\n\nmsg.payload = confirmation;\nmsg.order = {\n    lines: order.order_line,   // original ordered items\n};\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 600,
+        "y": 1080,
+        "wires": [
+            [
+                "e436a1b73277c67c",
+                "0ac8c42ba36b3b3c"
+            ]
+        ]
+    },
+    {
+        "id": "0ac8c42ba36b3b3c",
+        "type": "debug",
+        "z": "f602d90e86f27e0a",
+        "name": "Dispatch payload",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 890,
+        "y": 1080,
+        "wires": []
+    },
+    {
+        "id": "e436a1b73277c67c",
+        "type": "link out",
+        "z": "f602d90e86f27e0a",
+        "name": "link out 3",
+        "mode": "link",
+        "links": [
+            "4d983b47edea68c6"
+        ],
+        "x": 865,
+        "y": 1160,
+        "wires": []
+    },
+    {
+        "id": "2de9edf9ec03b58f",
+        "type": "debug",
+        "z": "f602d90e86f27e0a",
+        "name": "Fetch Sales Orders Debug",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 840,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "40d0f227ef9e9a60",
+        "type": "debug",
+        "z": "f602d90e86f27e0a",
+        "name": "Odoo login debug",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 790,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "1f12408174fb35a5",
+        "type": "function",
+        "z": "f602d90e86f27e0a",
+        "name": "Delay Dispatch",
+        "func": "const DAYS_TO_WAIT = 3; // change this to 1, 2, 5, etc.\n\n// Node-RED Delay Dispatch Function (5 min after order)\nlet orders = msg.payload.result;\nif (!orders || orders.length === 0) return null;\n\nlet now = new Date();\nlet messages = [];\n\norders.forEach(order => {\n    if (!order.date_order) return;\n\n    // Parse Odoo date_order as UTC\n    let orderDate = new Date(order.date_order + \"Z\"); \n    // let diffMinutes = (now.getTime() - orderDate.getTime()) / (1000 * 60);\n\n    let diffMs = now.getTime() - orderDate.getTime();\n    let diffDays = diffMs / (1000 * 60 * 60 * 24); // convert milliseconds → days\n    \n    // Debug\n    // node.warn(`${order.name}: orderDate=${orderDate.toISOString()}, now=${now.toISOString()}, diffMinutes=${diffMinutes.toFixed(2)}`);\n\n    // Only dispatch if 5 minutes have passed\n    if (diffDays >= DAYS_TO_WAIT) {\n        if (order.picking_ids && order.picking_ids.length > 0) {\n            order.picking_ids.forEach(pickId => {\n                // Store order in flow context for later nodes\n                flow.set(\"order_by_picking_\" + pickId, order);\n\n                // Push picking ID downstream\n                messages.push({ payload: pickId });\n            });\n        }\n    } else {\n        // Optional: show wait time in node status\n        // let wait = (5 - diffMinutes).toFixed(1);\n        // node.status({ fill: \"yellow\", shape: \"ring\", text: `${order.name}: wait ${wait} min` });\n        let wait = (DAYS_TO_WAIT - diffDays).toFixed(2);\n        node.status({ fill: \"yellow\", shape: \"ring\", text: `${order.name}: wait ${wait} days` });\n\n    }\n});\n\n// If there are pickings ready, return them; else null\nreturn messages.length > 0 ? messages : null;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 270,
+        "y": 380,
+        "wires": [
+            [
+                "fetch_picking_details"
+            ]
+        ]
+    },
+    {
+        "id": "flatten_picking_ids",
+        "type": "function",
+        "z": "f602d90e86f27e0a",
+        "name": "Flatten picking_ids",
+        "func": "// Flatten picking_ids from all sale orders\nlet orders = msg.payload.result;\n\nlet messages = [];\n\nif(!orders || orders.length === 0){\n    return null;\n}\n\norders.forEach(order => {\n    if(order.picking_ids && order.picking_ids.length > 0){\n        order.picking_ids.forEach(picking_id => {\n\n            flow.set(\"order_by_picking_\" + picking_id, order);\n\n            messages.push({ payload: picking_id });\n        });\n    }\n});\n\nreturn [messages];",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 510,
+        "y": 380,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "fbf4c6d698937030",
+        "type": "debug",
+        "z": "f602d90e86f27e0a",
+        "name": "Picking ids debug",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 780,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "73a56fa7431f1ffb",
+        "type": "function",
+        "z": "1eeeb17a011bc4da",
+        "name": "Dispatch payload",
+        "func": "let confirmation = msg.payload;\nlet order = msg.order;   // original order stored previously\nnode.warn(msg.payload);\n\n// Parse promised delivery date\nlet pdd = new Date(confirmation.promised_delivery_date);\nlet tracking_id = confirmation.origin;\n\n// Subtract 2 days to get dispatch date\npdd.setDate(pdd.getDate() - 2);\nlet dispatched_at = pdd.toISOString().slice(0, 10);\n\n// Shipment ID logic\n// Take year from promised delivery date\nlet year = confirmation.promised_delivery_date.slice(0, 4);\n\n// Generate random 4-digit number padded\nlet rand = Math.floor(Math.random() * 9999) + 1;\nlet randStr = String(rand).padStart(4, '0');\n\nlet shipment_id = `Lulea-SH-${year}-${randStr}`;\n\n// Build dispatch payload\nmsg.payload = {\n    order_id: confirmation.order_id,\n    sender: \"lulea\",\n    receiver: \"nkcc\",\n    dispatched_at: dispatched_at,\n    shipment_id: shipment_id,\n    lines: order.lines, // unchanged from original\n    tracking_order_id: tracking_id\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 630,
+        "y": 140,
+        "wires": [
+            [
+                "dc1e1005dd327a9c",
+                "a1b278973dbb3ff4",
+                "186d31a33fa89beb"
+            ]
+        ]
+    },
+    {
+        "id": "dc1e1005dd327a9c",
+        "type": "debug",
+        "z": "1eeeb17a011bc4da",
+        "name": "Dispatch payload",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 860,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "4d983b47edea68c6",
+        "type": "link in",
+        "z": "1eeeb17a011bc4da",
+        "name": "link in 4",
+        "links": [
+            "e436a1b73277c67c"
+        ],
+        "x": 405,
+        "y": 140,
+        "wires": [
+            [
+                "73a56fa7431f1ffb"
+            ]
+        ]
+    },
+    {
+        "id": "186d31a33fa89beb",
+        "type": "mqtt out",
+        "z": "1eeeb17a011bc4da",
+        "name": "Publish dispatch to nkcc",
+        "topic": "lulea/shipment/dispatch",
+        "qos": "2",
+        "retain": "true",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "243fc102c47c93ec",
+        "x": 630,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "a1b278973dbb3ff4",
+        "type": "link out",
+        "z": "1eeeb17a011bc4da",
+        "name": "link out 4",
+        "mode": "link",
+        "links": [
+            "ec2d281194b7cfb3"
+        ],
+        "x": 805,
+        "y": 420,
+        "wires": []
+    },
+    {
+        "id": "117ad45e48d7c385",
+        "type": "debug",
+        "z": "eccd5da7d0165a63",
+        "name": "Order received from nkcc",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 600,
+        "y": 40,
+        "wires": []
+    },
+    {
+        "id": "750a628870312302",
+        "type": "mqtt in",
+        "z": "eccd5da7d0165a63",
+        "name": "Subscribe to nkcc and receive order",
+        "topic": "nkcc2lulea/sales_order/new",
+        "qos": "2",
+        "datatype": "json",
+        "broker": "finland_broker",
+        "nl": false,
+        "rap": false,
+        "rh": 0,
+        "inputs": 0,
+        "x": 240,
+        "y": 40,
+        "wires": [
+            [
+                "117ad45e48d7c385",
+                "a81bc7c65d846cfd"
+            ]
+        ]
+    },
+    {
+        "id": "a81bc7c65d846cfd",
+        "type": "function",
+        "z": "eccd5da7d0165a63",
+        "name": "Authenticate odoo admin",
+        "func": "let db = \"ltu_odoo_db\";\nlet username = \"admin\";\nlet password = \"admin\";\nlet customerId = 49;\n\nflow.set(\"originalOrder\", msg.payload);\nflow.set(\"db\", db);\nflow.set(\"username\", username);\nflow.set(\"password\", password);\nflow.set(\"customerId\", customerId);\n\nmsg.payload = {\n        jsonrpc: \"2.0\",\n        method: \"call\",\n        params: {\n            service: \"common\",\n            method: \"authenticate\",\n            args: [\n                db,\n                username,\n                password,\n                {}\n            ]\n        },\n    id: \"authentication_request_ltu_admin\"\n};\n\nnode.warn(msg);\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 250,
+        "y": 180,
+        "wires": [
+            [
+                "e4320366fbbbb6f0"
+            ]
+        ]
+    },
+    {
+        "id": "e4320366fbbbb6f0",
+        "type": "http request",
+        "z": "eccd5da7d0165a63",
+        "name": "Login to Odoo",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [
+            {
+                "keyType": "other",
+                "keyValue": "Content-Type",
+                "valueType": "other",
+                "valueValue": "application/json"
+            }
+        ],
+        "x": 600,
+        "y": 180,
+        "wires": [
+            [
+                "dcf0a1f9c881ffde",
+                "f66239bf27d9e009"
+            ]
+        ]
+    },
+    {
+        "id": "dcf0a1f9c881ffde",
+        "type": "debug",
+        "z": "eccd5da7d0165a63",
+        "name": "Odoo login response",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 610,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "d2f0a21466fe8b94",
+        "type": "http request",
+        "z": "eccd5da7d0165a63",
+        "name": "Odoo Product Search API",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [
+            {
+                "keyType": "other",
+                "keyValue": "Content-Type",
+                "valueType": "other",
+                "valueValue": "application/json"
+            }
+        ],
+        "x": 1190,
+        "y": 320,
+        "wires": [
+            [
+                "f54ff98c3cee1f09",
+                "transform_line"
+            ]
+        ]
+    },
+    {
+        "id": "f54ff98c3cee1f09",
+        "type": "debug",
+        "z": "eccd5da7d0165a63",
+        "name": "Product Search Result",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "x": 1170,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "f66239bf27d9e009",
+        "type": "function",
+        "z": "eccd5da7d0165a63",
+        "name": "Store user id",
+        "func": "let userid = msg.payload.result;\nflow.set(\"userid\", userid);\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 890,
+        "y": 180,
+        "wires": [
+            [
+                "prepare_order"
+            ]
+        ]
+    },
+    {
+        "id": "8fdccdaf04c012ba",
+        "type": "http request",
+        "z": "eccd5da7d0165a63",
+        "name": "Quotation",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [
+            {
+                "keyType": "other",
+                "keyValue": "Content-Type",
+                "valueType": "other",
+                "valueValue": "application/json"
+            }
+        ],
+        "x": 2120,
+        "y": 320,
+        "wires": [
+            [
+                "72b2da2231bb8589",
+                "02ee78411886f4e0"
+            ]
+        ]
+    },
+    {
+        "id": "72b2da2231bb8589",
+        "type": "debug",
+        "z": "eccd5da7d0165a63",
+        "name": "Quotation created",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 2100,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "6d5ddc6afdf2c66d",
+        "type": "function",
+        "z": "eccd5da7d0165a63",
+        "name": "Build order register payload",
+        "func": "let quotation = msg.payload.result[0];\n\nmsg.payload = {\n    event: \"order_registered\",\n    order_id: quotation.name,\n    customer_name: \"NKCC\",\n    order_date: quotation.date_order,\n    status: \"Order registered\"\n};\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 2980,
+        "y": 100,
+        "wires": [
+            [
+                "f7a1c8646a5cc593",
+                "ce8afa754ec54ed5"
+            ]
+        ]
+    },
+    {
+        "id": "02ee78411886f4e0",
+        "type": "function",
+        "z": "eccd5da7d0165a63",
+        "name": "Fetch quotation details",
+        "func": "let orderId = msg.payload.result;\n\nif (!orderId) {\n    return null;\n}\n\nmsg.payload = {\n    jsonrpc: \"2.0\",\n    method: \"call\",\n    params: {\n        service: \"object\",\n        method: \"execute_kw\",\n        args: [\n            flow.get(\"db\"),\n            flow.get(\"userid\"),\n            flow.get(\"password\"),\n            \"sale.order\",\n            \"read\",\n            [[orderId]]\n        ]\n    },\n    id: \"fetch_quotation_\" + Date.now()\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 2440,
+        "y": 160,
+        "wires": [
+            [
+                "d9086db92d79693c"
+            ]
+        ]
+    },
+    {
+        "id": "d9086db92d79693c",
+        "type": "http request",
+        "z": "eccd5da7d0165a63",
+        "name": "Fetch quotation details",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [
+            {
+                "keyType": "other",
+                "keyValue": "Content-Type",
+                "valueType": "other",
+                "valueValue": "application/json"
+            }
+        ],
+        "x": 2680,
+        "y": 160,
+        "wires": [
+            [
+                "0f2999ab7828d3e3",
+                "6d5ddc6afdf2c66d",
+                "77a1d6550ca4eb6f"
+            ]
+        ]
+    },
+    {
+        "id": "f7a1c8646a5cc593",
+        "type": "mqtt out",
+        "z": "eccd5da7d0165a63",
+        "name": "Publish registration to AIM",
+        "topic": "lulea/neworder",
+        "qos": "2",
+        "retain": "true",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "243fc102c47c93ec",
+        "x": 4010,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "0f2999ab7828d3e3",
+        "type": "debug",
+        "z": "eccd5da7d0165a63",
+        "name": "Odoo order id",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 2680,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "77a1d6550ca4eb6f",
+        "type": "function",
+        "z": "eccd5da7d0165a63",
+        "name": "Fetch Line ids",
+        "func": "let order = msg.payload.result[0];\n\nif (!order) {\n    node.error(\"Order not found!\");\n    return null;\n}\n\nmsg.orderHeader = order;\n\nmsg.payload = {\n    jsonrpc: \"2.0\",\n    method: \"call\",\n    params: {\n        service: \"object\",\n        method: \"execute_kw\",\n        args: [\n            flow.get(\"db\"),\n            flow.get(\"userid\"),\n            flow.get(\"password\"),\n            \"sale.order.line\",\n            \"read\",\n            [order.order_line]\n        ]\n    },\n    id: \"fetched_line_details_\" + Date.now()\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 2980,
+        "y": 160,
+        "wires": [
+            [
+                "83a299ef14b83f74"
+            ]
+        ]
+    },
+    {
+        "id": "83a299ef14b83f74",
+        "type": "http request",
+        "z": "eccd5da7d0165a63",
+        "name": "Fetch Line details",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [
+            {
+                "keyType": "other",
+                "keyValue": "Content-Type",
+                "valueType": "other",
+                "valueValue": "application/json"
+            }
+        ],
+        "x": 4010,
+        "y": 160,
+        "wires": [
+            [
+                "63400e9c70b624cd",
+                "2ae0821d8d2249f6"
+            ]
+        ]
+    },
+    {
+        "id": "63400e9c70b624cd",
+        "type": "debug",
+        "z": "eccd5da7d0165a63",
+        "name": "Line details detched",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 4280,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "2ae0821d8d2249f6",
+        "type": "function",
+        "z": "eccd5da7d0165a63",
+        "name": "Fetch stock details",
+        "func": "let lines = msg.payload.result;\n\nlet productIds = lines.map(line => line.product_id[0]);\n\nif (productIds.length === 0) {\n    msg.stockCheck = [];\n    return msg;\n}\n\nmsg.payload = {\n    jsonrpc: \"2.0\",\n    method: \"call\",\n    params: {\n        service: \"object\",\n        method: \"execute_kw\",\n        args: [\n            flow.get(\"db\"),\n            flow.get(\"userid\"),\n            flow.get(\"password\"),\n            \"product.product\",\n            \"read\",\n            [productIds]\n        ]\n    },\n    id: \"fetched_stock_details_\" + Date.now()\n};\n\nmsg.orderLines = lines;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 4290,
+        "y": 160,
+        "wires": [
+            [
+                "98f8d715b431f6dd"
+            ]
+        ]
+    },
+    {
+        "id": "98f8d715b431f6dd",
+        "type": "http request",
+        "z": "eccd5da7d0165a63",
+        "name": "Fetch Stock Levels",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [
+            {
+                "keyType": "other",
+                "keyValue": "Content-Type",
+                "valueType": "other",
+                "valueValue": "application/json"
+            }
+        ],
+        "x": 4570,
+        "y": 160,
+        "wires": [
+            [
+                "98188529411f172d",
+                "8d26c7a5200fa9d5"
+            ]
+        ]
+    },
+    {
+        "id": "98188529411f172d",
+        "type": "debug",
+        "z": "eccd5da7d0165a63",
+        "name": "Fetched stock levels",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 4560,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "8d26c7a5200fa9d5",
+        "type": "function",
+        "z": "eccd5da7d0165a63",
+        "name": "Store stock info and Prepare min qty payload",
+        "func": "flow.set(\"stockInfo\", msg.payload.result || []);\n\nlet lines = msg.orderLines;\nlet productIds = lines.map(line => line.product_id[0]);\n\nmsg.payload = {\n    jsonrpc: \"2.0\",\n    method: \"call\",\n    params: {\n        service: \"object\",\n        method: \"execute_kw\",\n        args: [\n            flow.get(\"db\"),\n            flow.get(\"userid\"),\n            flow.get(\"password\"),\n            \"stock.warehouse.orderpoint\",\n            \"search_read\",\n            [[[\"product_id\", \"in\", productIds]]],\n            { fields: [\"product_id\", \"product_min_qty\"] }\n        ]\n    },\n    id: \"fetched_product_minqty_\" + Date.now()\n};\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 4950,
+        "y": 160,
+        "wires": [
+            [
+                "d701445b5f1e9183"
+            ]
+        ]
+    },
+    {
+        "id": "d701445b5f1e9183",
+        "type": "http request",
+        "z": "eccd5da7d0165a63",
+        "name": "Fetch product MinQty",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [
+            {
+                "keyType": "other",
+                "keyValue": "Content-Type",
+                "valueType": "other",
+                "valueValue": "application/json"
+            }
+        ],
+        "x": 5360,
+        "y": 160,
+        "wires": [
+            [
+                "194d66fe2c835af1",
+                "7eb768571d1a6a48"
+            ]
+        ]
+    },
+    {
+        "id": "194d66fe2c835af1",
+        "type": "debug",
+        "z": "eccd5da7d0165a63",
+        "name": "Fetched product MinQty",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 5370,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "7eb768571d1a6a48",
+        "type": "function",
+        "z": "eccd5da7d0165a63",
+        "name": "Merge stock info and min qty for product",
+        "func": "let lines = msg.orderLines;\n\nif (!lines) {\n    node.error(\"lines missing\");\n    return null;\n}\n\nflow.set(\"orderpoints\", msg.payload.result || []);\n\nlet stockInfo = flow.get(\"stockInfo\") || [];\nlet orderpoints = flow.get(\"orderpoints\") || [];\n\nmsg.orderLines = lines.map(line => {\n    let stock = stockInfo.find(s => s.id === line.product_id[0]) || {};\n    let op = orderpoints.find(o => o.product_id[0] === line.product_id[0]) || {};\n\n    return {\n        ...line,\n        stock_qty_available: stock.qty_available || 0,\n        stock_free_qty: stock.free_qty || 0,\n        product_min_qty: op.product_min_qty || 0\n    };\n});\n\nflow.set(\"stockInfo\", null);\nflow.set(\"orderpoints\", null);\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 5780,
+        "y": 160,
+        "wires": [
+            [
+                "256c1d7792422aaf",
+                "6356015e86aca565"
+            ]
+        ]
+    },
+    {
+        "id": "256c1d7792422aaf",
+        "type": "debug",
+        "z": "eccd5da7d0165a63",
+        "name": "Merged stock info and min qty",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 5770,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "8f308c660f93c739",
+        "type": "http request",
+        "z": "eccd5da7d0165a63",
+        "name": "update promised delivery date",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [
+            {
+                "keyType": "other",
+                "keyValue": "Content-Type",
+                "valueType": "other",
+                "valueValue": "application/json"
+            }
+        ],
+        "x": 6570,
+        "y": 160,
+        "wires": [
+            [
+                "b3b66ef152e2a4da"
+            ]
+        ]
+    },
+    {
+        "id": "6356015e86aca565",
+        "type": "function",
+        "z": "eccd5da7d0165a63",
+        "name": "Calculate Promised Delivery Date",
+        "func": "let orderHeader = msg.orderHeader;\nlet orderLines = msg.orderLines;\n\nlet orderDateStr = orderHeader.date_order;\nif (!orderDateStr) {\n    node.error(\"Missing date_order in sale.order\");\n    return null;\n}\n\nlet orderDate = new Date(orderDateStr);\n\nlet promisedDate = new Date(orderDate);\npromisedDate.setDate(promisedDate.getDate() + 5);\n\nlet yyyy = promisedDate.getFullYear();\nlet mm = String(promisedDate.getMonth() + 1).padStart(2, '0');\nlet dd = String(promisedDate.getDate()).padStart(2, '0');\nmsg.promised_delivery_date = `${yyyy}-${mm}-${dd}`;\n\nmsg.payload = {\n    jsonrpc: \"2.0\",\n    method: \"call\",\n    params: {\n        service: \"object\",\n        method: \"execute_kw\",\n        args: [\n            \"ltu_odoo_db\",\n            msg.userid,\n            \"admin\",\n            \"sale.order\",\n            \"write\",\n            [[orderHeader.id], { promised_delivery_date: msg.promised_delivery_date }]\n        ]\n    }\n};\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 6200,
+        "y": 160,
+        "wires": [
+            [
+                "8f308c660f93c739",
+                "d15599193ddc723a"
+            ]
+        ]
+    },
+    {
+        "id": "d15599193ddc723a",
+        "type": "debug",
+        "z": "eccd5da7d0165a63",
+        "name": "promised delivery date",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 6190,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "b3b66ef152e2a4da",
+        "type": "function",
+        "z": "eccd5da7d0165a63",
+        "name": "Confirm quotation",
+        "func": "let quotationId = msg.orderHeader.id;\nflow.set(\"quotationId\", quotationId); // from draft creation\n\nlet originalOrderDate = flow.get(\"originalOrderDate\"); // from draft creation\n\nif (!quotationId) {\n    node.error(\"Quotation not found\");\n    return null;\n}\n\nmsg.payload = {\n    jsonrpc: \"2.0\",\n    method: \"call\",\n    params: {\n        service: \"object\",\n        method: \"execute_kw\",\n        args: [\n            flow.get(\"db\"),\n            flow.get(\"userid\"),\n            flow.get(\"password\"),\n            \"sale.order\",\n            \"action_confirm\",\n            [[quotationId]]\n        ]\n    },\n    id: `confirm_quotation_${quotationId}_${Date.now()}`\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 6870,
+        "y": 160,
+        "wires": [
+            [
+                "929f83ed38e5685d"
+            ]
+        ]
+    },
+    {
+        "id": "929f83ed38e5685d",
+        "type": "http request",
+        "z": "eccd5da7d0165a63",
+        "name": "Confirm quotation",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [
+            {
+                "keyType": "other",
+                "keyValue": "Content-Type",
+                "valueType": "other",
+                "valueValue": "application/json"
+            }
+        ],
+        "x": 7130,
+        "y": 160,
+        "wires": [
+            [
+                "cbacd2895253f26e",
+                "18f4272f2155af29"
+            ]
+        ]
+    },
+    {
+        "id": "fb0a2e9f48b5d6f8",
+        "type": "mqtt out",
+        "z": "eccd5da7d0165a63",
+        "name": "Publish Confirmation to NKCC",
+        "topic": "lulea2nkcc/sales_order/confirmation",
+        "qos": "1",
+        "retain": "true",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "243fc102c47c93ec",
+        "x": 7810,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "72da48bf4bbf13fe",
+        "type": "function",
+        "z": "eccd5da7d0165a63",
+        "name": "Build confirmation payload",
+        "func": "let order = msg.order;\nlet orderHeader = msg.orderHeader || flow.get(\"originalOrder\");\n\nif (!order) {\n    node.error(\"Order details missing. Cannot prepare confirmation.\");\n    return null;\n}\n\nmsg.payload = {\n    order_id: orderHeader.name,                  \n    order_date: orderHeader.date_order,           \n    expected_delivery_date: orderHeader.commitment_date, \n    promised_delivery_date: msg.promised_delivery_date || order.commitment_date,\n    notes: order.notes || \"Order confirmed\",\n    order_reference: orderHeader.client_order_ref,\n    tracking_order_id : order.tracking_order_id\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 7500,
+        "y": 380,
+        "wires": [
+            [
+                "fb0a2e9f48b5d6f8",
+                "69aa659a081981d8"
+            ]
+        ]
+    },
+    {
+        "id": "cbacd2895253f26e",
+        "type": "debug",
+        "z": "eccd5da7d0165a63",
+        "name": "Confirmed quotation",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 7140,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "69aa659a081981d8",
+        "type": "debug",
+        "z": "eccd5da7d0165a63",
+        "name": "Confirmation Payload",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 7510,
+        "y": 480,
+        "wires": []
+    },
+    {
+        "id": "ce8afa754ec54ed5",
+        "type": "debug",
+        "z": "eccd5da7d0165a63",
+        "name": "Order register payload",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 2990,
+        "y": 40,
+        "wires": []
+    },
+    {
+        "id": "18f4272f2155af29",
+        "type": "function",
+        "z": "eccd5da7d0165a63",
+        "name": "Update original order date",
+        "func": "let quotationId = flow.get(\"quotationId\");\nlet originalOrderDate = flow.get(\"originalOrderDate\"); // from draft creation\n\nif (!quotationId || !originalOrderDate) {\n    node.error(\"Missing quotation ID or original order date\");\n    return null;\n}\n\nmsg.payload = {\n    jsonrpc: \"2.0\",\n    method: \"call\",\n    params: {\n        service: \"object\",\n        method: \"execute_kw\",\n        args: [\n            flow.get(\"db\"),\n            flow.get(\"userid\"),\n            flow.get(\"password\"),\n            \"sale.order\",\n            \"write\",\n            [[quotationId], { date_order: originalOrderDate }]\n        ]\n    },\n    id: `set_original_date_${quotationId}_${Date.now()}`\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 7390,
+        "y": 160,
+        "wires": [
+            [
+                "226caf08b975719a"
+            ]
+        ]
+    },
+    {
+        "id": "226caf08b975719a",
+        "type": "http request",
+        "z": "eccd5da7d0165a63",
+        "name": "Update original order date",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [
+            {
+                "keyType": "other",
+                "keyValue": "Content-Type",
+                "valueType": "other",
+                "valueValue": "application/json"
+            }
+        ],
+        "x": 7650,
+        "y": 160,
+        "wires": [
+            [
+                "72da48bf4bbf13fe"
+            ]
+        ]
+    },
+    {
+        "id": "prepare_order",
+        "type": "function",
+        "z": "eccd5da7d0165a63",
+        "name": "Prepare Order",
+        "func": "let order = flow.get(\"originalOrder\");\n\nif (!order || !order.lines) {\n    node.error(\"Order or order lines missing\");\n    return null;\n}\n\nmsg.payload = order.lines;\nmsg.order = order;\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 240,
+        "y": 320,
+        "wires": [
+            [
+                "split_lines"
+            ]
+        ]
+    },
+    {
+        "id": "split_lines",
+        "type": "split",
+        "z": "eccd5da7d0165a63",
+        "name": "Split Order Lines",
+        "splt": "\\n",
+        "spltType": "str",
+        "arraySplt": 1,
+        "arraySpltType": "len",
+        "stream": false,
+        "addname": "payload",
+        "property": "payload",
+        "x": 610,
+        "y": 320,
+        "wires": [
+            [
+                "build_request"
+            ]
+        ]
+    },
+    {
+        "id": "build_request",
+        "type": "function",
+        "z": "eccd5da7d0165a63",
+        "name": "Build SKU Request",
+        "func": "let line = msg.payload;\n\nif (!line.sku) \n    return null;\n\nlet db = flow.get(\"db\");\nlet userid = flow.get(\"userid\");\nlet password = flow.get(\"password\");\n\nmsg.payload = {\n    jsonrpc: \"2.0\",\n    method: \"call\",\n    params: {\n        service: \"object\",\n        method: \"execute_kw\",\n        args: [\n            db,\n            userid,\n            password,\n            \"product.product\",\n            \"search_read\",\n            [[[\"default_code\", \"=\", line.sku.trim()]]]\n        ]\n    },\n    id: `search_${line.sku}`\n};\n\nmsg.line = line;\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 890,
+        "y": 320,
+        "wires": [
+            [
+                "d2f0a21466fe8b94"
+            ]
+        ]
+    },
+    {
+        "id": "transform_line",
+        "type": "function",
+        "z": "eccd5da7d0165a63",
+        "name": "Transform Line",
+        "func": "let product = msg.payload.result && msg.payload.result[0];\nlet line = msg.line;\n\nif (!product) {\n    node.warn(`Product not found for SKU: ${line.sku}`);\n    return null;\n}\n\nmsg.payload = {\n    product_id: product.id,\n    name: line.name || line.sku,\n    product_uom_qty: line.qty || 1,\n    price_unit: product.list_price || 0\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1460,
+        "y": 320,
+        "wires": [
+            [
+                "join_lines"
+            ]
+        ]
+    },
+    {
+        "id": "join_lines",
+        "type": "join",
+        "z": "eccd5da7d0165a63",
+        "name": "Join Lines",
+        "mode": "auto",
+        "build": "array",
+        "property": "payload",
+        "propertyType": "msg",
+        "key": "",
+        "joiner": "",
+        "joinerType": "str",
+        "useparts": true,
+        "accumulate": false,
+        "timeout": "",
+        "count": "",
+        "reduceRight": false,
+        "reduceExp": "",
+        "reduceInit": "",
+        "reduceInitType": "",
+        "reduceFixup": "",
+        "x": 1680,
+        "y": 320,
+        "wires": [
+            [
+                "create_quotation"
+            ]
+        ]
+    },
+    {
+        "id": "create_quotation",
+        "type": "function",
+        "z": "eccd5da7d0165a63",
+        "name": "Create Quotation",
+        "func": "let collected = msg.payload;\nlet order = msg.order;\n\nlet db = flow.get(\"db\");\nlet userid = flow.get(\"userid\");\nlet password = flow.get(\"password\");\n\nlet formattedLines = [];\nfor (let i = 0; i < collected.length; i++) {\n    formattedLines.push([0, 0, collected[i]]);\n}\n\nlet orderDate = new Date(order.order_date);\nlet yyyy = orderDate.getFullYear();\nlet mm = String(orderDate.getMonth() + 1).padStart(2, '0');\nlet dd = String(orderDate.getDate()).padStart(2, '0');\norderDate = `${yyyy}-${mm}-${dd} 00:00:00`;\n\nflow.set(\"originalOrderDate\", orderDate);\n\nmsg.payload = {\n    jsonrpc: \"2.0\",\n    method: \"call\",\n    params: {\n        service: \"object\",\n        method: \"execute_kw\",\n        args: [\n            db,\n            userid,\n            password,\n            \"sale.order\",\n            \"create\",\n            [\n                {\n                    partner_id: flow.get(\"customerId\"),\n                    order_line: formattedLines,\n                    pricelist_id: 1,\n                    date_order: orderDate,\n                    commitment_date: order.expected_delivery_date,\n                    client_order_ref: order.order_reference,\n                    name: order.order_id,\n                    origin: order.tracking_order_id\n                }\n            ]\n        ]\n    },\n    id: `create_quotation_${Date.now()}`\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1890,
+        "y": 320,
+        "wires": [
+            [
+                "8fdccdaf04c012ba"
+            ]
+        ]
+    },
+    {
+        "id": "b941046f8147ec45",
+        "type": "function",
+        "z": "eccd5da7d0165a63",
+        "name": "Fetch Quotation Details",
+        "func": "let orderId = flow.get(\"quotationId\");\nif (!orderId) {\n    return null;\n}\n\nmsg.payload = {\n    jsonrpc: \"2.0\",\n    method: \"call\",\n    params: {\n        service: \"object\",\n        method: \"execute_kw\",\n        args: [\n            flow.get(\"db\"),\n            flow.get(\"userid\"),\n            flow.get(\"password\"),\n            \"sale.order\",\n            \"read\",\n            [[orderId]],\n            {\n                fields: [\n                    \"name\",\n                    \"partner_id\",\n                    \"client_order_ref\",\n                    \"commitment_date\",\n                    \"state\",\n                    \"amount_total\",\n                    \"order_line\",\n                    \"date_order\"\n                ]\n            }\n        ]\n    },\n    id: \"fetch_quotation_\" + Date.now()\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 3710,
+        "y": 440,
+        "wires": [
+            [
+                "d69382466931b00f"
+            ]
+        ]
+    },
+    {
+        "id": "d69382466931b00f",
+        "type": "http request",
+        "z": "eccd5da7d0165a63",
+        "name": "Quotation Details",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [
+            {
+                "keyType": "other",
+                "keyValue": "Content-Type",
+                "valueType": "other",
+                "valueValue": "application/json"
+            }
+        ],
+        "x": 4010,
+        "y": 460,
+        "wires": [
+            [
+                "409aec37ed54bfbf"
+            ]
+        ]
+    },
+    {
+        "id": "409aec37ed54bfbf",
+        "type": "debug",
+        "z": "eccd5da7d0165a63",
+        "name": "Quotation Details",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 3990,
+        "y": 640,
+        "wires": []
+    },
+    {
+        "id": "cc604889da599685",
+        "type": "function",
+        "z": "eccd5da7d0165a63",
+        "name": "Handle Auth Response",
+        "func": "if (!msg.line || !msg.payload.result) {\n    return null;\n}\n\nlet product = msg.payload.result[0];\nlet line = msg.line;\nlet order = msg.order;\nlet totalLines = order.lines.length || 0;\nlet collected = flow.get(\"orderLinesTemp\") || [];\n\nif (!product) {\n    node.warn(`Product not found for SKU: ${line.sku}`);\n    return null;\n}\n\n// Add this product line to the collected list\ncollected.push({\n    product_id: product.id,\n    name: line.name || line.sku,\n    product_uom_qty: line.qty || 1,\n    price_unit: product.list_price || 0\n});\n\n// Save updated list back into memory\nflow.set(\"orderLinesTemp\", collected);\n\n// Check if ALL product lookups are finished\nif (collected.length === totalLines) {\n\n    // Attach results to msg for next node\n    msg.orderLines = collected;\n    msg.order = order;\n\n    // Cleanup\n    flow.set(\"orderLinesTemp\", null);\n    flow.set(\"originalOrder\", null);\n\n    return msg; // send to Create Draft Quotation node\n}\n\n// Not finished yet. wait for the next product result\nreturn null;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 3450,
+        "y": 560,
+        "wires": [
+            [
+                "19f369bd9f170f07"
+            ]
+        ]
+    },
+    {
+        "id": "19f369bd9f170f07",
+        "type": "function",
+        "z": "eccd5da7d0165a63",
+        "name": "Create draft quotation",
+        "func": "let order = msg.order;\nlet orderLines = msg.orderLines;\n\nlet db = flow.get(\"db\");\nlet userid = flow.get(\"userid\");\nlet password = flow.get(\"password\");\n\nlet formattedLines = orderLines.map(line => [0, 0, line]);\n\n// let orderDate = order.order_date;\n// if (orderDate && !orderDate.includes(\" \")) {\n//     orderDate += \" 00:00:00\";\n// }\n\nlet orderDate = new Date(order.order_date);\nlet yyyy = orderDate.getFullYear();\nlet mm = String(orderDate.getMonth() + 1).padStart(2, '0');\nlet dd = String(orderDate.getDate()).padStart(2, '0');\norderDate = `${yyyy}-${mm}-${dd} 00:00:00`;\n\nflow.set(\"originalOrderDate\", orderDate); // store for later\n\nmsg.payload = {\n    jsonrpc: \"2.0\",\n    method: \"call\",\n    params: {\n        service: \"object\",\n        method: \"execute_kw\",\n        args: [\n            db,\n            userid,\n            password,\n            \"sale.order\",\n            \"create\",\n            [\n                {\n                    partner_id: msg.customerId || flow.get(\"customerId\"),\n                    order_line: formattedLines,\n                    pricelist_id: 1,\n                    date_order: orderDate,\n                    commitment_date: order.expected_delivery_date,\n                    client_order_ref: order.order_reference,\n                    name: order.order_id,\n                    origin: order.tracking_order_id\n                }\n            ]\n        ]\n    },\n    id: `create_quotation_${Date.now()}`\n};\n\nreturn msg;\n\n\n                    ",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 3300,
+        "y": 600,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "b41ac964c51c6d25",
+        "type": "function",
+        "z": "eccd5da7d0165a63",
+        "name": "Create quotation",
+        "func": "// ---------------- VALIDATION ----------------\nif (!msg.line || !msg.payload.result) {\n    return null;\n}\n\nlet product = msg.payload.result[0];\nlet line = msg.line;\nlet order = msg.order;\n\nlet db = flow.get(\"db\");\nlet userid = flow.get(\"userid\");\nlet password = flow.get(\"password\");\n\nlet totalLines = order.lines.length || 0;\nlet collected = flow.get(\"orderLinesTemp\") || [];\n\nif (!product) {\n    node.warn(`Product not found for SKU: ${line.sku}`);\n    return null;\n}\n\n// ---------------- COLLECT LINE ----------------\ncollected.push({\n    product_id: product.id,\n    name: line.name || line.sku,\n    product_uom_qty: line.qty || 1,\n    price_unit: product.list_price || 0\n});\n\nflow.set(\"orderLinesTemp\", collected);\n\n// ---------------- WAIT UNTIL ALL LINES READY ----------------\nif (collected.length !== totalLines) {\n    return null; // still waiting for more responses\n}\n\n// ---------------- BUILD QUOTATION ----------------\n\n// format order lines for Odoo: create a new line\nlet formattedLines = [];\nfor (let i = 0; i < collected.length; i++) {\n    formattedLines.push([0, 0, collected[i]]);\n}\n\n// format date\nlet orderDate = new Date(order.order_date);\nlet yyyy = orderDate.getFullYear();\nlet mm = String(orderDate.getMonth() + 1).padStart(2, '0');\nlet dd = String(orderDate.getDate()).padStart(2, '0');\norderDate = `${yyyy}-${mm}-${dd} 00:00:00`;\n\nflow.set(\"originalOrderDate\", orderDate);\n\n// ---------------- BUILD RPC PAYLOAD ----------------\nmsg.payload = {\n    jsonrpc: \"2.0\",\n    method: \"call\",\n    params: {\n        service: \"object\",\n        method: \"execute_kw\",\n        args: [\n            db,\n            userid,\n            password,\n            \"sale.order\",\n            \"create\",\n            [\n                {\n                    partner_id: flow.get(\"customerId\"),\n                    order_line: formattedLines,\n                    pricelist_id: 1,\n                    date_order: orderDate,\n                    commitment_date: order.expected_delivery_date,\n                    client_order_ref: order.order_reference,\n                    name: order.order_id,\n                    origin: order.tracking_order_id\n                }\n            ]\n        ]\n    },\n    id: `create_quotation_${Date.now()}`\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 3060,
+        "y": 580,
+        "wires": [
+            [
+                "19f369bd9f170f07"
+            ]
+        ]
+    },
+    {
+        "id": "8d239dbcec6045cf",
+        "type": "function",
+        "z": "eccd5da7d0165a63",
+        "name": "Search Products by SKU",
+        "func": "let userid = flow.get(\"userid\");\nlet db = flow.get(\"db\");\nlet password = flow.get(\"password\");\nlet order = flow.get(\"originalOrder\");\n\nif (!order || !order.lines) {\n    node.error(\"Order or order lines missing\");\n    return null;\n}\n\nflow.set(\"orderLinesTemp\", []);\n\nfor (let i = 0; i < order.lines.length; i++) {\n    let line = order.lines[i];\n\n    let sku;\n    if (line.sku) {\n        sku = line.sku.trim();\n\n        node.send({\n            payload : {\n                jsonrpc: \"2.0\",\n                method: \"call\",\n                params: {\n                    service: \"object\",\n                    method: \"execute_kw\",\n                    args: [\n                        db,\n                        userid,\n                        password,\n                        \"product.product\",\n                        \"search_read\",\n                        [[[\"default_code\", \"=\", sku]]]\n                    ]\n                },\n                id: `search_product_${sku}`\n            },\n            line,\n            order,\n            userid\n        });\n\n    } else {\n        sku = \"\";\n    }\n}\n\nreturn null;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 3210,
+        "y": 740,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "1a7c11ea47ab2f87",
+        "type": "inject",
+        "z": "fa827fda12010390",
+        "name": "Trigger order validation",
+        "props": [],
+        "repeat": "60",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 1,
+        "topic": "",
+        "x": 190,
+        "y": 140,
+        "wires": [
+            [
+                "86406fffd622236d"
+            ]
+        ]
+    },
+    {
+        "id": "86406fffd622236d",
+        "type": "function",
+        "z": "fa827fda12010390",
+        "name": "Authenticate odoo admin",
+        "func": "let db = \"ltu_odoo_db\";\nlet username = \"admin\";\nlet password = \"admin\";\n\nflow.set(\"db\", db);\nflow.set(\"username\", username);\nflow.set(\"password\", password);\n\nmsg.payload = {\n    jsonrpc: \"2.0\",\n    method: \"call\",\n    params: {\n        service: \"common\",\n        method: \"authenticate\",\n        args: [db, username, password, {}]\n    },\n    id: \"authentication_request_ltu_admin\"\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 490,
+        "y": 140,
+        "wires": [
+            [
+                "da5f0b05be366511"
+            ]
+        ]
+    },
+    {
+        "id": "da5f0b05be366511",
+        "type": "http request",
+        "z": "fa827fda12010390",
+        "name": "Login to Odoo",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [
+            {
+                "keyType": "other",
+                "keyValue": "Content-Type",
+                "valueType": "other",
+                "valueValue": "application/json"
+            }
+        ],
+        "x": 820,
+        "y": 140,
+        "wires": [
+            [
+                "223dad123935faea",
+                "55eca31100ff6eb4"
+            ]
+        ]
+    },
+    {
+        "id": "223dad123935faea",
+        "type": "debug",
+        "z": "fa827fda12010390",
+        "name": "Odoo login response",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 790,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "55eca31100ff6eb4",
+        "type": "function",
+        "z": "fa827fda12010390",
+        "name": "Store user id",
+        "func": "let userid = msg.payload.result;\nflow.set(\"userid\", userid);\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1070,
+        "y": 140,
+        "wires": [
+            [
+                "277f4e235ebcb0db"
+            ]
+        ]
+    },
+    {
+        "id": "277f4e235ebcb0db",
+        "type": "function",
+        "z": "fa827fda12010390",
+        "name": "Prepare Payload to fetch undelivered orders",
+        "func": "let userid = flow.get(\"userid\");\n\nif (!userid) {\n    node.warn(\"Waiting for Odoo authentication...\");\n    return null;\n}\n\nlet db = flow.get(\"db\");\nlet password = flow.get(\"password\");\n\nmsg.payload = {\n  jsonrpc: \"2.0\",\n  method: \"call\",\n  params: {\n    service: \"object\",\n    method: \"execute_kw\",\n    args: [\n      db,\n      userid,\n      password,\n      \"sale.order\",\n      \"search_read\",\n      [\n        [\n          [\"state\",\"=\",\"sale\"], // Fetch sales orders -> fetch confirmed orders\n          [\"picking_ids.state\",\"!=\",\"done\"]  // Fetch orders which have at least one picking not delivered\n        ]\n      ]\n    ]\n  },\n  id: \"fetch_undelivered_confirmed_orders\"\n};\n\nreturn msg;\n\n\n\n\n\n// let userid = flow.get(\"userid\");\n\n// if (!userid) {\n//     node.warn(\"Waiting for Odoo authentication...\");\n//     return null;\n// }\n\n// let db = flow.get(\"db\");\n// let password = flow.get(\"password\");\n\n// msg.payload = {\n//   jsonrpc: \"2.0\",\n//   method: \"call\",\n//   params: {\n//     service: \"object\",\n//     method: \"execute_kw\",\n//     args: [\n//       db,\n//       userid,\n//       password,\n//       \"sale.order\",\n//       \"search_read\",\n//       [\n//         [\n//           [\"state\",\"=\",\"sale\"], // Fetch sales orders -> fetch confirmed orders\n//           [\"picking_ids.state\",\"!=\",\"done\"]  // Fetch orders which have at least one picking not delivered\n//         ]\n//       ],\n//       {\n//         fields: [\n//                     'id',\n//                     'name', \n//                     'partner_id', \n//                     'date_order', \n//                     'commitment_date', \n//                     'amount_total', \n//                     'order_line',\n//                     'state', \n//                     'picking_ids',\n//                     'origin'\n//                 ]\n//       }\n//     ]\n//   },\n//   id: \"fetch_undelivered_confirmed_orders\"\n// };\n\n// return msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1390,
+        "y": 140,
+        "wires": [
+            [
+                "c41387d897ea737e"
+            ]
+        ]
+    },
+    {
+        "id": "c41387d897ea737e",
+        "type": "http request",
+        "z": "fa827fda12010390",
+        "name": "Fetch Undelivered Orders",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [
+            {
+                "keyType": "other",
+                "keyValue": "Content-Type",
+                "valueType": "other",
+                "valueValue": "application/json"
+            }
+        ],
+        "x": 1730,
+        "y": 140,
+        "wires": [
+            [
+                "5da1f22ccc6e0f86",
+                "1de9f18a2e2e28fd"
+            ]
+        ]
+    },
+    {
+        "id": "5da1f22ccc6e0f86",
+        "type": "debug",
+        "z": "fa827fda12010390",
+        "name": "Fetch Undelivered Orders",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1740,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "db42da50f6792fe1",
+        "type": "function",
+        "z": "fa827fda12010390",
+        "name": "Filter orders ready to be delivered",
+        "func": "// Filter orders that are at least 3 days old \nconst DAYS_TO_WAIT = 0; \nlet orders = msg.payload.result; \nif (!orders || orders.length === 0) \nreturn null; \n\nlet now = new Date(); \nlet oldOrders = []; \norders.forEach(order => { \n    if (!order.date_order) \n        return; \n\nlet orderDate = new Date(order.date_order + \"Z\"); \nlet diffMs = now.getTime() - orderDate.getTime(); \nlet diffDays = diffMs / (1000 * 60 * 60 * 24); // ms → days \nif (diffDays >= DAYS_TO_WAIT) { \n    oldOrders.push(order); \n    } \n}); \n\nmsg.payload = oldOrders; \nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 2120,
+        "y": 140,
+        "wires": [
+            [
+                "de5806b7b165bb3b"
+            ]
+        ]
+    },
+    {
+        "id": "de5806b7b165bb3b",
+        "type": "function",
+        "z": "fa827fda12010390",
+        "name": "Extract Picking IDS of orders ready to be delivered",
+        "func": "let orders = msg.payload;\nif (!orders || orders.length === 0) return null;\n\nlet allPickingIds = [];\n\norders.forEach(order => {\n    if (order.picking_ids && order.picking_ids.length > 0) {\n        allPickingIds.push(...order.picking_ids); // flatten all IDs\n    }\n});\n\nif (allPickingIds.length === 0) return null;\n\nmsg.payload = allPickingIds;\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 2520,
+        "y": 140,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "a3d7b0ec4223f66c",
+        "type": "function",
+        "z": "fa827fda12010390",
+        "name": "Fetch Picking Details of ready orders",
+        "func": "let pickingIds = msg.payload;\n\nif (!pickingIds || pickingIds.length === 0) \n    return null;\n\nlet userid = flow.get(\"userid\");\nlet db = flow.get(\"db\");\nlet password = flow.get(\"password\");\n\nmsg.payload = {\n    jsonrpc: \"2.0\",\n    method: \"call\",\n    params: {\n        service: \"object\",\n        method: \"execute_kw\",\n        args: [\n            db,\n            userid,\n            password,\n            \"stock.picking\",\n            \"read\",\n            [pickingIds]\n        ]\n    },\n    id: \"fetched_ready_orders_picking_details\"\n};\n\nreturn msg;\n\n\n\n\n// let pickingIds = msg.payload;\n\n// if (!pickingIds || pickingIds.length === 0) \n//     return null;\n\n// let userid = flow.get(\"userid\");\n// let db = flow.get(\"db\");\n// let password = flow.get(\"password\");\n\n// msg.payload = {\n//     jsonrpc: \"2.0\",\n//     method: \"call\",\n//     params: {\n//         service: \"object\",\n//         method: \"execute_kw\",\n//         args: [\n//             db,\n//             userid,\n//             password,\n//             \"stock.picking\",\n//             \"read\",\n//             [pickingIds],\n//             { fields: ['id','name','state'] }\n//         ]\n//     },\n//     id: \"fetched_picking_details\"\n// };\n\n// return msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 2960,
+        "y": 140,
+        "wires": [
+            [
+                "84d1c5d9615633ee"
+            ]
+        ]
+    },
+    {
+        "id": "84d1c5d9615633ee",
+        "type": "http request",
+        "z": "fa827fda12010390",
+        "name": "Fetch picking details of ready orders",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [
+            {
+                "keyType": "other",
+                "keyValue": "Content-Type",
+                "valueType": "other",
+                "valueValue": "application/json"
+            }
+        ],
+        "x": 3340,
+        "y": 140,
+        "wires": [
+            [
+                "2854e297006a3777",
+                "64411376b91174b0"
+            ]
+        ]
+    },
+    {
+        "id": "2854e297006a3777",
+        "type": "debug",
+        "z": "fa827fda12010390",
+        "name": "Fetched picking details of ready orders",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 3320,
+        "y": 40,
+        "wires": []
+    },
+    {
+        "id": "64411376b91174b0",
+        "type": "function",
+        "z": "fa827fda12010390",
+        "name": "Filter pickings having stock ready",
+        "func": "if (!msg.payload || !msg.payload.result || msg.payload.result.length === 0) {\n    return null;\n}\n\nvar pickingIds = [];\nfor (var i = 0; i < msg.payload.result.length; i++) {\n    var p = msg.payload.result[i];\n    if (p.state === \"assigned\") {\n        pickingIds.push(p.id);\n    }\n}\n\nif (pickingIds.length === 0) \n    return null;\n\nmsg.payload = pickingIds;\nreturn msg;\n\n// if (!msg.payload || msg.payload.result.length === 0) {\n//     return null;\n// }\n\n// let pickingIds = msg.payload.result\n//     .filter(p => p.state === \"assigned\")\n//     .map(p => p.id); \n\n// if (pickingIds.length === 0) \n//     return null;\n\n// msg.payload = pickingIds;\n// return msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 3740,
+        "y": 140,
+        "wires": [
+            [
+                "c112d118674249b6"
+            ]
+        ]
+    },
+    {
+        "id": "c112d118674249b6",
+        "type": "function",
+        "z": "fa827fda12010390",
+        "name": "Fetch move lines of picking",
+        "func": "let pickingIds = msg.payload;\n\nif (!pickingIds || pickingIds.length === 0) \n    return null;\n\nlet userid = flow.get(\"userid\");\nlet db = flow.get(\"db\");\nlet password = flow.get(\"password\");\n\nmsg.payload = {\n    jsonrpc: \"2.0\",\n    method: \"call\",\n    params: {\n        service: \"object\",\n        method: \"execute_kw\",\n        args: [\n            db,\n            userid,\n            password,\n            \"stock.move.line\",\n            \"search_read\",\n            [[[ \"picking_id\", \"in\", pickingIds ]]], // all move lines for these pickings\n        ]\n    },\n    id: \"fetched_move_lines\"\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 4060,
+        "y": 140,
+        "wires": [
+            [
+                "743cb0c332eef6f6"
+            ]
+        ]
+    },
+    {
+        "id": "743cb0c332eef6f6",
+        "type": "http request",
+        "z": "fa827fda12010390",
+        "name": "Fetch move lines of picking",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [
+            {
+                "keyType": "other",
+                "keyValue": "Content-Type",
+                "valueType": "other",
+                "valueValue": "application/json"
+            }
+        ],
+        "x": 4380,
+        "y": 140,
+        "wires": [
+            [
+                "e9a874d6433ada62"
+            ]
+        ]
+    },
+    {
+        "id": "b24e43eb6504c05f",
+        "type": "function",
+        "z": "fa827fda12010390",
+        "name": "Map move line to its picking id",
+        "func": "let moveLines = msg.payload.result;\n\nif (!moveLines || moveLines.length === 0)\n    return null;\n\nlet pickingIds = [];\nlet pickings = [];\n\nfor (let i = 0; i < moveLines.length; i++) {\n    let ml = moveLines[i];\n    let pid = ml.picking_id[0];\n\n    // check if this picking_id already exists in pickings array\n    let found = false;\n    for (let j = 0; j < pickings.length; j++) {\n        if (pickings[j].picking_id === pid) {\n            pickings[j].move_lines.push(ml);\n            found = true;\n            break;\n        }\n    }\n\n    // if not found, create new entry\n    if (!found) {\n        pickings.push({ picking_id: pid, move_lines: [ml] });\n        pickingIds.push(pid);\n    }\n}\n\nnode.warn(\"Total pickings: \" + pickings.length);\n\nmsg.payload = pickings;\nmsg.pickings_to_validate = pickingIds;\nreturn msg;\n\n// let moveLines = msg.payload.result; // from Odoo\n// let pickingMap = {};\n\n// moveLines.forEach(ml => {\n//     let pid = ml.picking_id[0];  // id from [id, name]\n//     if (!pickingMap[pid]) pickingMap[pid] = [];\n//     pickingMap[pid].push(ml);\n// });\n\n// let totalPickings = Object.keys(pickingMap).length;\n// node.warn(`Total pickings: ${totalPickings}`);\n\n// msg.payload = {\n//     totalPickings: totalPickings,\n//     pickings: pickingMap\n// }; \n\n// msg.pickings_to_validate = Object.keys(pickingMap);\n// return msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 4690,
+        "y": 140,
+        "wires": [
+            [
+                "c53347e0dc043e63"
+            ]
+        ]
+    },
+    {
+        "id": "c53347e0dc043e63",
+        "type": "function",
+        "z": "fa827fda12010390",
+        "name": "Set done for move lines",
+        "func": "let userid = flow.get(\"userid\");\nlet db = flow.get(\"db\");\nlet password = flow.get(\"password\");\n\nlet move_lines = [];\nlet pickingIds = [];\n\nif (msg.payload.pickings) {\n    for (let pid in msg.payload.pickings) {\n        pickingIds.push(pid);\n        move_lines.push(...msg.payload.pickings[pid]);\n    }\n} else if (msg.payload.result) {\n    move_lines = msg.payload.result;\n}\n\nif (!move_lines || move_lines.length === 0) \n    return null;\n\n// Collect all move line IDs\nlet move_line_ids = move_lines.map(ml => ml.id);\n\nmsg.payload = {\n    jsonrpc: \"2.0\",\n    id: Date.now(),\n    method: \"call\",\n    params: {\n        service: \"object\",\n        method: \"execute_kw\",\n        args: [\n            db,\n            userid,\n            password,\n            \"stock.move.line\",\n            \"write\",\n            [move_line_ids, { qty_done: move_lines[0].reserved_qty }] // same qty for all\n        ]\n    }\n};\n\nmsg.pickings_to_validate = pickingIds; // propagate for later validation\n\nreturn msg; // single message for HTTP request node",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 5010,
+        "y": 140,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "b740265df40023a2",
+        "type": "http request",
+        "z": "fa827fda12010390",
+        "name": "Set done for move lines",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [
+            {
+                "keyType": "other",
+                "keyValue": "Content-Type",
+                "valueType": "other",
+                "valueValue": "application/json"
+            }
+        ],
+        "x": 5310,
+        "y": 140,
+        "wires": [
+            [
+                "ea775196999347e9",
+                "8abaa0405b389c1d"
+            ]
+        ]
+    },
+    {
+        "id": "ea775196999347e9",
+        "type": "debug",
+        "z": "fa827fda12010390",
+        "name": "Set done for move lines",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 5310,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "8abaa0405b389c1d",
+        "type": "function",
+        "z": "fa827fda12010390",
+        "name": "Validate",
+        "func": "let userid = flow.get(\"userid\");\nlet db = flow.get(\"db\");\nlet password = flow.get(\"password\");\n\nlet pickings = msg.pickings_to_validate || [];\nif (!pickings.length) {\n    node.warn(\"No pickings to validate!\");\n    return null;\n}\n\npickings.forEach((pid, index) => {\n    setTimeout(() => {\n        let validateMsg = {\n            payload: {\n                jsonrpc: \"2.0\",\n                id: Date.now(),\n                method: \"call\",\n                params: {\n                    service: \"object\",\n                    method: \"execute_kw\",\n                    args: [\n                        db,\n                        userid,\n                        password,\n                        \"stock.picking\",\n                        \"button_validate\",\n                        [[parseInt(pid)]]\n                    ]\n                }\n            },\n            picking_id: pid\n        };\n        node.send(validateMsg);\n\n    }, index * 400); // 0.4s delay per picking\n});\n\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 5570,
+        "y": 140,
+        "wires": [
+            [
+                "68714f58455e7973"
+            ]
+        ]
+    },
+    {
+        "id": "68714f58455e7973",
+        "type": "http request",
+        "z": "fa827fda12010390",
+        "name": "Validate picking",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [
+            {
+                "keyType": "other",
+                "keyValue": "Content-Type",
+                "valueType": "other",
+                "valueValue": "application/json"
+            }
+        ],
+        "x": 5760,
+        "y": 140,
+        "wires": [
+            [
+                "a3fa16054b5c780f",
+                "20f5b21762113262"
+            ]
+        ]
+    },
+    {
+        "id": "b18221997597c35e",
+        "type": "debug",
+        "z": "fa827fda12010390",
+        "name": "pop up validate",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 6250,
+        "y": 560,
+        "wires": []
+    },
+    {
+        "id": "0b1a0f2a730ee160",
+        "type": "function",
+        "z": "fa827fda12010390",
+        "name": "pop up validate",
+        "func": "let db = flow.get(\"db\");\nlet userid = flow.get(\"userid\");\nlet password = flow.get(\"password\");\n    \nlet result = msg.payload.result;\nif (result && result.res_model === \"stock.immediate.transfer\") {\n    let wizard_model = result.res_model;\n    let picking_id = result.context.button_validate_picking_ids[0];\n\n    msg.payload = {\n        jsonrpc: \"2.0\",\n        id: Date.now(),\n        method: \"call\",\n        params: {\n            service: \"object\",\n            method: \"execute_kw\",\n            args: [\n                db,\n                userid,\n                password,\n                wizard_model,\n                \"process\",\n                [[picking_id]]\n            ]\n        }\n    };\n    return msg;\n}\n\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 6000,
+        "y": 340,
+        "wires": [
+            [
+                "766cf436e457d3a1"
+            ]
+        ]
+    },
+    {
+        "id": "766cf436e457d3a1",
+        "type": "http request",
+        "z": "fa827fda12010390",
+        "name": "pop up validate",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://odoo_ltu:8069/jsonrpc",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [
+            {
+                "keyType": "other",
+                "keyValue": "Content-Type",
+                "valueType": "other",
+                "valueValue": "application/json"
+            }
+        ],
+        "x": 6220,
+        "y": 380,
+        "wires": [
+            [
+                "b18221997597c35e"
+            ]
+        ]
+    },
+    {
+        "id": "20f5b21762113262",
+        "type": "function",
+        "z": "fa827fda12010390",
+        "name": "Dispatch payload",
+        "func": "let picking_id = msg.picking_id;\n\nif (!picking_id) {\n    node.warn(\"No picking_id in message\");\n    return null;\n}\n\nlet order = flow.get(\"order_by_picking_\" + picking_id);\n\nif (!order) {\n    node.warn(\"No order found in flow context for picking_id \" + picking_id);\n    return null;\n}\n\nnode.warn(order);\n\nlet dispatchPayload = {\n    order_id: order.name || \"\",\n    promised_delivery_date: order.commitment_date || \"\",\n    origin: order.origin || \"\",\n    lines: order.order_line || []\n};\n\nlet now = new Date();\nlet dispatched_at = now.toISOString().slice(0, 10);\n\n// Year for shipment ID\nlet year = now.getFullYear();\n\n// Generate random 4-digit number\nlet rand = Math.floor(Math.random() * 9999) + 1;\nlet randStr = String(rand).padStart(4, '0');\nlet shipment_id = `Lulea-SH-${year}-${randStr}`;\n\nmsg.payload = {\n    order_id: dispatchPayload.order_id,\n    sender: \"lulea\",\n    receiver: \"nkcc\",\n    dispatched_at: dispatched_at,\n    shipment_id: shipment_id,\n    tracking_order_id: dispatchPayload.origin\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 6470,
+        "y": 140,
+        "wires": [
+            [
+                "7910dbf5e2e69283",
+                "5353a2e82b8fd6b5",
+                "a557d80b820ba048"
+            ]
+        ]
+    },
+    {
+        "id": "7910dbf5e2e69283",
+        "type": "debug",
+        "z": "fa827fda12010390",
+        "name": "Dispatch payload",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 6450,
+        "y": 40,
+        "wires": []
+    },
+    {
+        "id": "5353a2e82b8fd6b5",
+        "type": "mqtt out",
+        "z": "fa827fda12010390",
+        "name": "Publish dispatch to nkcc",
+        "topic": "lulea/shipment/dispatch",
+        "qos": "2",
+        "retain": "true",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "243fc102c47c93ec",
+        "x": 6750,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "a557d80b820ba048",
+        "type": "link out",
+        "z": "fa827fda12010390",
+        "name": "link out 5",
+        "mode": "link",
+        "links": [
+            "ec2d281194b7cfb3"
+        ],
+        "x": 6785,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "a3fa16054b5c780f",
+        "type": "debug",
+        "z": "fa827fda12010390",
+        "name": "Validate picking",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 5760,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "1de9f18a2e2e28fd",
+        "type": "function",
+        "z": "fa827fda12010390",
+        "name": "Filter orders ready to be delivered",
+        "func": "// Filter + Extract Picking IDs in one node\nconst DAYS_TO_WAIT = 0;\n\nlet orders = msg.payload.result;\n\nif (orders.length === 0) {\n    return null;\n}\n\nlet now = new Date();\nlet pickingIdsToDeliver = [];\n\norders.forEach(order => {\n    if (!order.date_order) \n        return;\n\n    let orderDate = new Date(order.date_order + \"Z\");\n    let diffMs = now.getTime() - orderDate.getTime();\n    let diffDays = diffMs / (1000 * 60 * 60 * 24);\n\n    // Step 1: Filter orders\n    if (diffDays >= DAYS_TO_WAIT) {\n\n        // Step 2: Extract picking IDs\n        if (order.picking_ids && order.picking_ids.length > 0) {\n\n            order.picking_ids.forEach(pid => {\n                flow.set(\"order_by_picking_\" + pid, order);\n            });\n\n            pickingIdsToDeliver.push(...order.picking_ids);\n        }\n    }\n});\n\nif (pickingIdsToDeliver.length === 0) {\n    return null;\n}\n\nmsg.payload = pickingIdsToDeliver;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 2410,
+        "y": 360,
+        "wires": [
+            [
+                "a3d7b0ec4223f66c"
+            ]
+        ]
+    },
+    {
+        "id": "e646c67742862e30",
+        "type": "debug",
+        "z": "fa827fda12010390",
+        "name": "Fetched move lines",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 4760,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "e9a874d6433ada62",
+        "type": "function",
+        "z": "fa827fda12010390",
+        "name": "function 5",
+        "func": "let userid = flow.get(\"userid\");\nlet db = flow.get(\"db\");\nlet password = flow.get(\"password\");\n\nlet moveLines = msg.payload.result;\n\nif (!moveLines || moveLines.length === 0) {\n    return null;\n}\n\nlet pickingIdsSet = new Set();\nlet move_line_ids = [];\n\nfor (let i = 0; i < moveLines.length; i++) {\n    let ml = moveLines[i];\n    let pid = ml.picking_id[0];\n\n    pickingIdsSet.add(pid);\n\n    move_line_ids.push(ml.id);\n}\n\nconst pickingIds = Array.from(pickingIdsSet);\nnode.warn(\"Total pickings: \" + pickingIds.length);\n\nmsg.payload = {\n    jsonrpc: \"2.0\",\n    id: Date.now(),\n    method: \"call\",\n    params: {\n        service: \"object\",\n        method: \"execute_kw\",\n        args: [\n            db,\n            userid,\n            password,\n            \"stock.move.line\",\n            \"write\",\n            [\n                move_line_ids,\n                { qty_done: moveLines[0].reserved_qty } // assumes same qty\n            ]\n        ]\n    }\n};\n\nmsg.pickings_to_validate = pickingIds;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 4750,
+        "y": 280,
+        "wires": [
+            [
+                "b740265df40023a2",
+                "e646c67742862e30"
+            ]
+        ]
+    },
+    {
+        "id": "88c7b786d4b81ad7",
+        "type": "function",
+        "z": "48ba189ad58a8beb",
+        "name": "Status",
+        "func": "node.warn(msg.payload);\n\nlet dispatch = msg.payload;\nlet confirmation = msg.confirmation;\nlet promisedDate = confirmation ? new Date(confirmation.promised_delivery_date) : new Date(dispatch.dispatched_at);\nlet lastTimestamp = new Date(dispatch.dispatched_at);\nlet tracking_id = dispatch.tracking_order_id;\n\nfunction addHours(date, hours) {\n    let d = new Date(date);\n    d.setHours(d.getHours() + hours);\n    return d;\n}\n\nlet checkpoints = [\n    { status: \"in_transit\", location: \"Haparanda, Sweden\" },\n    { status: \"customs\", location: \"Oulu, Finland\" },\n    { status: \"out_for_delivery\", location: \"Home Depot, Finland\" },\n    { status: \"delivered\", location: \"NKCC, Finland\" }\n];\n\nlet updates = [];\n\ncheckpoints.forEach(cp => {\n    lastTimestamp = addHours(lastTimestamp, 1);\n    updates.push({\n        shipment_id: dispatch.shipment_id,\n        status: cp.status,\n        location: cp.location,\n        timestamp: lastTimestamp.toISOString(),\n        eta: promisedDate.toISOString(),\n        tracking_order_id: tracking_id\n    });\n});\n\nmsg.payload = updates;\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 350,
+        "y": 200,
+        "wires": [
+            [
+                "b6cde16c1f8e9489",
+                "04bf259b34ebbb29"
+            ]
+        ]
+    },
+    {
+        "id": "b6cde16c1f8e9489",
+        "type": "split",
+        "z": "48ba189ad58a8beb",
+        "name": "Split updates",
+        "splt": "\\n",
+        "spltType": "json",
+        "arraySplt": 1,
+        "arraySpltType": "len",
+        "stream": false,
+        "addname": "",
+        "property": "payload",
+        "x": 570,
+        "y": 200,
+        "wires": [
+            [
+                "9b3338cfe65729ae"
+            ]
+        ]
+    },
+    {
+        "id": "9b3338cfe65729ae",
+        "type": "delay",
+        "z": "48ba189ad58a8beb",
+        "name": "30s interval",
+        "pauseType": "rate",
+        "timeout": "5",
+        "timeoutUnits": "seconds",
+        "rate": "1",
+        "nbRateUnits": "10",
+        "rateUnits": "seconds",
+        "randomFirst": "0",
+        "randomLast": "0",
+        "randomUnits": "seconds",
+        "drop": false,
+        "allowrate": false,
+        "outputs": 1,
+        "x": 770,
+        "y": 200,
+        "wires": [
+            [
+                "072279d2bff9cb4f"
+            ]
+        ]
+    },
+    {
+        "id": "aa34a8ab8363539d",
+        "type": "debug",
+        "z": "48ba189ad58a8beb",
+        "name": "Send to NKCC",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1170,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "ec2d281194b7cfb3",
+        "type": "link in",
+        "z": "48ba189ad58a8beb",
+        "name": "link in 6",
+        "links": [
+            "a1b278973dbb3ff4",
+            "a557d80b820ba048"
+        ],
+        "x": 205,
+        "y": 160,
+        "wires": [
+            [
+                "88c7b786d4b81ad7"
+            ]
+        ]
+    },
+    {
+        "id": "52a16ffdc32d199c",
+        "type": "mqtt out",
+        "z": "48ba189ad58a8beb",
+        "name": "Publish status to nkcc",
+        "topic": "lulea/shipment/status",
+        "qos": "2",
+        "retain": "true",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "243fc102c47c93ec",
+        "x": 1140,
+        "y": 340,
+        "wires": []
+    },
+    {
+        "id": "072279d2bff9cb4f",
+        "type": "function",
+        "z": "48ba189ad58a8beb",
+        "name": "Format payload for NKCC",
+        "func": "msg.payload = {\n    shipment_id: msg.payload.shipment_id,\n    status: msg.payload.status,\n    location: msg.payload.location,\n    timestamp: msg.payload.timestamp,\n    eta: msg.payload.eta,\n    tracking_order_id: msg.payload.tracking_order_id\n};\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 870,
+        "y": 320,
+        "wires": [
+            [
+                "aa34a8ab8363539d",
+                "52a16ffdc32d199c"
+            ]
+        ]
+    },
+    {
+        "id": "04bf259b34ebbb29",
+        "type": "debug",
+        "z": "48ba189ad58a8beb",
+        "name": "debug 3",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 390,
+        "y": 300,
+        "wires": []
+    }
+]

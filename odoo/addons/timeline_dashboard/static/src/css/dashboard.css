@@ -1,0 +1,132 @@
+.timeline-container {
+    margin-top: 20px;
+    font-family: Arial, sans-serif;
+}
+
+/* Top highlight */
+/* Top highlight in soft pastel blue */
+.highlight-box {
+    background: #e6f0ff;  /* soft pastel blue */
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 16px;
+    text-align: center;
+    color: #2f4f7f;       /* slightly darker blue for readability */
+}
+
+/* Flow row */
+.timeline-flow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Individual boxes */
+.timeline-box {
+    padding: 15px;
+    border-radius: 12px;
+    min-width: 140px;
+    text-align: center;
+    font-size: 14px;
+    margin: 5px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+/* Colors */
+.timeline-box.green {
+    background: #dff5e8; /* pastel green */
+    color: #2e6f4f;
+}
+
+.timeline-box.blue {
+    background: #e3edff; /* pastel blue */
+    color: #2f4f7f;
+}
+
+.timeline-box.purple {
+    background: #efe4ff; /* pastel purple */
+    color: #5a3e85;
+}
+
+.timeline-box.orange {
+    background: #ffe9d6; /* pastel orange */
+    color: #8a4b1f;
+}
+
+/* Order Placed */
+.timeline-box.yellow {
+    background: #fff0f5;  /* pastel pink / lavender blush */
+    color: #7a3e5f;
+}
+
+/* Dispatched */
+.timeline-box.teal {
+    background: #ffe5b4;  /* pastel apricot */
+    color: #8a4b1f;
+}
+
+/* Order → Dispatch → Delivered: same color family (soft pink/magenta) */
+
+/* Timeline stages in yellow shades */
+
+/* Order Placed: lightest */
+.timeline-box.placed {
+    background: #fff9e6;  /* very pale yellow */
+    color: #8a6d1f;
+}
+
+/* Order Confirmed: slightly darker */
+.timeline-box.confirmed {
+    background: #fff2cc;  /* light pastel yellow */
+    color: #7a5c18;
+}
+
+/* Dispatched: medium yellow */
+.timeline-box.dispatched {
+    background: #ffe699;  /* medium pastel yellow */
+    color: #6b4e12;
+}
+
+/* Delivered / Done: strongest yellow */
+.timeline-box.delivered {
+    background: #ffd966;  /* rich pastel yellow */
+    color: #5c3f0d;
+}
+
+/* Arrows */
+.arrow {
+    font-size: 20px;
+    margin: 0 10px;
+    color: #888; /* softer arrow */
+}
+
+/* Lateness */
+.lateness-box {
+    margin-top: 20px;
+    padding: 12px;
+    border-radius: 10px;
+    background: #f4f6f8;
+    text-align: center;
+    font-size: 16px;
+    color: #444;
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+/* Lateness colors */
+.lateness-box.green {
+    background: #dff5e8;
+    color: #2e6f4f;
+}
+
+.lateness-box.red {
+    background: #ffe0e0; /* soft red */
+    color: #8a2d2d;
+}
+
+.lateness-box.blue {
+    background: #e3edff;
+    color: #2f4f7f;
+}

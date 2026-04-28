@@ -1,0 +1,23 @@
+<odoo>
+    <record id="view_order_form_custom" model="ir.ui.view">
+        <field name="name">sale.order.form.inherit.custom</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <!-- Add field under delivery date -->
+            <!-- <xpath expr="//page[@name='other_information']//group[@name='sale_shipping'/div[@name='commitment_date_div']]" position="after">
+                     <group string="Customer Delivery Info">
+                        <field name="expected_delivery_date" widget="date"/>
+                    </group> 
+		               <div class="o_row mt-3">
+                    <field name="expected_delivery_date" class="oe_inline"/>
+                </div>
+            </xpath>
+            -->
+
+            <xpath expr="//page[@name='other_information']//group[@name='sale_shipping']" position="inside">
+                <field name="promised_delivery_date"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

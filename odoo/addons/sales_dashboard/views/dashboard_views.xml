@@ -1,0 +1,214 @@
+<odoo>
+
+    <!-- ============================= -->
+    <!-- Received Orders Dashboard -->
+    <!-- ============================= -->
+
+    <record id="view_received_orders_graph" model="ir.ui.view">
+        <field name="name">received.orders.graph</field>
+        <field name="model">sale.order</field>
+        <field name="arch" type="xml">
+            <graph string="Received Orders" type="bar">
+	    	<field name="date_order" interval="week"/>
+	    </graph>
+        </field>
+    </record>
+
+    <record id="view_received_orders_pivot" model="ir.ui.view">
+        <field name="name">received.orders.pivot</field>
+        <field name="model">sale.order</field>
+        <field name="arch" type="xml">
+            <pivot string="Received Orders">
+                <field name="date_order" type="row" interval="week"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="action_received_orders_dashboard" model="ir.actions.act_window">
+        <field name="name">Received Orders</field>
+        <field name="res_model">sale.order</field>
+        <field name="view_mode">graph,pivot</field>
+        <field name="domain">[]</field>
+    </record>
+
+    <!-- ============================= -->
+    <!-- Delivered Orders Dashboard -->
+    <!-- ============================= -->
+
+    <record id="view_delivered_orders_graph" model="ir.ui.view">
+        <field name="name">delivered.orders.graph</field>
+        <field name="model">stock.picking</field>
+        <field name="arch" type="xml">
+            <graph string="Delivered Orders" type="bar">
+                <field name="date_done" interval="week"/>
+            </graph>
+        </field>
+    </record>
+
+    <record id="view_delivered_orders_pivot" model="ir.ui.view">
+        <field name="name">delivered.orders.pivot</field>
+        <field name="model">stock.picking</field>
+        <field name="arch" type="xml">
+            <pivot string="Delivered Orders">
+                <field name="date_done" type="row" interval="week"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="action_delivered_orders_dashboard" model="ir.actions.act_window">
+        <field name="name">Delivered Orders</field>
+        <field name="res_model">stock.picking</field>
+        <field name="view_mode">graph,pivot</field>
+        <field name="domain">[('state','=','done'),('picking_type_code','=','outgoing')]</field>
+    </record>
+    
+    <!-- ============================= -->
+    <!-- Pending Confirmed Orders Dashboard (Not Delivered) -->
+    <!-- ============================= -->
+
+    <record id="view_pending_confirmed_orders_graph" model="ir.ui.view">
+        <field name="name">pending.confirmed.orders.graph</field>
+        <field name="model">sale.order</field>
+        <field name="arch" type="xml">
+            <graph string="Pending Orders" type="bar">
+                <field name="date_order" interval="week"/>
+            </graph>
+        </field>
+    </record>
+
+    <record id="view_pending_confirmed_orders_pivot" model="ir.ui.view">
+        <field name="name">pending.confirmed.orders.pivot</field>
+        <field name="model">sale.order</field>
+        <field name="arch" type="xml">
+            <pivot string="Pending Orders">
+                <field name="date_order" type="row" interval="week"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="action_pending_confirmed_orders_dashboard" model="ir.actions.act_window">
+        <field name="name">Pending Orders</field>
+        <field name="res_model">sale.order</field>
+        <field name="view_mode">graph,pivot</field>
+        <field name="domain">[('state','=','sale'), ('picking_ids.state','=','assigned')]</field>  <!-- Filter by undelivered orders -->
+    </record>
+    
+        <!-- ============================= -->
+    <!-- Average Shipping Time Dashboard -->
+    <!-- ============================= -->
+
+    <record id="view_avg_shipping_time_graph" model="ir.ui.view">
+    <field name="name">average.shipping.time.graph</field>
+    <field name="model">sale.order</field>
+    <field name="arch" type="xml">
+        <graph string="Average Shipping Time by Week" type="bar">
+            <!-- Group by order date week -->
+            <field name="date_order" interval="week"/>
+            <!-- Measure is average shipping time per order -->
+            <field name="shipping_time_days" type="measure" operator="avg"/>
+        </graph>
+    </field>
+</record>
+
+<record id="view_avg_shipping_time_pivot" model="ir.ui.view">
+    <field name="name">average.shipping.time.pivot</field>
+    <field name="model">sale.order</field>
+    <field name="arch" type="xml">
+        <pivot string="Average Shipping Time">
+            <field name="date_order" type="row" interval="week"/>
+            <field name="shipping_time_days" type="measure" operator="avg"/>
+        </pivot>
+    </field>
+</record>
+
+<record id="action_avg_shipping_time_dashboard" model="ir.actions.act_window">
+    <field name="name">Average Shipping Time</field>
+    <field name="res_model">sale.order</field>
+    <field name="view_mode">graph,pivot</field>
+    <field name="view_id" ref="view_avg_shipping_time_graph"/>
+    <field name="domain">[('state','=','sale'), ('effective_date','!=',False)]</field>
+</record>
+
+<!-- ============================= -->
+    <!-- Products & Prices Dashboard -->
+    <!-- ============================= -->
+
+    <!-- Graph: Product Prices -->
+    <record id="view_products_graph" model="ir.ui.view">
+        <field name="name">products.graph</field>
+        <field name="model">product.product</field>
+        <field name="arch" type="xml">
+            <graph string="Products &amp; Prices" type="bar">
+                <field name="list_price" type="measure"/>
+                <field name="name" type="row"/>
+            </graph>
+        </field>
+    </record>
+
+    <!-- Pivot: Product Prices -->
+    <record id="view_products_pivot" model="ir.ui.view">
+        <field name="name">products.pivot</field>
+        <field name="model">product.product</field>
+        <field name="arch" type="xml">
+            <pivot string="Products &amp; Prices">
+                <field name="name" type="row"/>
+                <field name="list_price" type="measure"/>
+                <field name="standard_price" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+
+    <!-- Action for Products & Prices -->
+    <record id="action_products_dashboard" model="ir.actions.act_window">
+        <field name="name">Products &amp; Prices</field>
+        <field name="res_model">product.product</field>
+        <field name="view_mode">graph,pivot</field>
+        <field name="domain">[]</field>
+    </record>
+    
+    <!-- ============================= -->
+    <!-- Menu Item for Dropdown -->
+    <!-- ============================= -->
+    
+    <menuitem
+        id="menu_orders_dashboard"
+        name="Dashboard"
+        sequence="10"/>
+
+    <!-- Menu Items for Each Dashboard -->
+    <menuitem
+        id="menu_received_orders_dashboard"
+        name="Received Orders"
+        parent="menu_orders_dashboard"
+        action="action_received_orders_dashboard"
+        sequence="1"/>
+
+    <menuitem
+        id="menu_delivered_orders_dashboard"
+        name="Delivered Orders"
+        parent="menu_orders_dashboard"
+        action="action_delivered_orders_dashboard"
+        sequence="2"/>
+        
+    <menuitem
+        id="menu_pending_confirmed_orders_dashboard"
+        name="Pending Orders"
+        parent="menu_orders_dashboard"
+        action="action_pending_confirmed_orders_dashboard"
+        sequence="3"/>
+        
+    <menuitem
+    id="menu_avg_shipping_time_dashboard"
+    name="Average Shipping Time"
+    parent="menu_orders_dashboard"
+    action="action_avg_shipping_time_dashboard"
+    sequence="4"/>
+    
+    <menuitem
+        id="menu_products_dashboard"
+        name="Products &amp; Prices"
+        parent="menu_orders_dashboard"
+        action="action_products_dashboard"
+        sequence="1"/>
+        
+</odoo>
